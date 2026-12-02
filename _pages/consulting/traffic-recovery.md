@@ -64,10 +64,9 @@ faqs:
           <a href="/contact/" class="sl-btn sl-btn--primary">Talk to me about your drop</a>
           <a href="#how-it-works" class="sl-btn sl-btn--outline">How I work</a>
         </div>
-        <p class="sl-hero__bio">I'm Andrew Gloyns, an independent SEO and AI search consultant with 15+ years' experience. I've managed hundreds of site migrations and been brought in as the independent to investigate traffic drops. If it's happened to your site, chances are I've seen it before. I'll work with your team to get the fixes in place and give you a clear roadmap to recovery.</p>
+        <div class="sl-hero__bio sl-hero__bio--face"><img class="sl-hero__face" src="/images/andrew-gloyns-face.webp" alt="Andrew Gloyns" width="64" height="64"><p>I'm Andrew Gloyns, an independent SEO and AI search consultant with 15+ years' experience. I've managed hundreds of site migrations and been brought in as the independent to investigate traffic drops. If it's happened to your site, chances are I've seen it before. I'll work with your team to get the fixes in place and give you a clear roadmap to recovery.</p></div>
       </div>
-      <div class="sl-hero__media">
-        <img class="sl-hero__photo" src="/images/andrew-gloyns.webp" alt="Andrew Gloyns, SEO traffic recovery consultant" width="669" height="792" fetchpriority="high">
+      <div class="sl-hero__media sl-hero__media--visual">
         <div class="sl-hero__chart" aria-hidden="true">
           <div class="sl-hero__chart-head"><strong>Organic clicks</strong><span>Last 12 months</span></div>
           <svg viewBox="0 0 300 110" width="100%">

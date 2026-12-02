@@ -180,6 +180,45 @@
 
     strong { font-weight: 500; color: #080227; }
   }
+
+  /* Service pages: the service's own visual fills the hero, with a small
+     headshot beside the bio instead of the big photo */
+  &__bio--face {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  &__face {
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  &__media--visual {
+    flex: 1 1 360px;
+    padding-bottom: 0;
+
+    .sl-hero__chart {
+      position: static;
+      width: 100%;
+      max-width: 480px;
+      margin-left: auto;
+      padding: 28px 30px 24px;
+      box-shadow: 0 24px 60px rgba(8, 2, 39, .08);
+    }
+
+    .sl-hero__chart-head { margin-bottom: 14px; font-size: 14px; }
+    .sl-answer__prompt { font-size: 15px; }
+    .sl-answer__text { font-size: 17px; line-height: 1.6; }
+    .sl-answer__tag { font-size: 13px; }
+    .sl-rank__row { margin-top: 14px; font-size: 15px; grid-template-columns: 120px 1fr; }
+    .sl-rank__row i { height: 16px; border-radius: 8px; }
+
+    @media (max-width: $tablet) { .sl-hero__chart { margin: 0 auto; } }
+  }
 }
 
 /* Mock AI answer card in the hero (first used on /consulting/ai-visibility-audit/) */

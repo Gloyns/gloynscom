@@ -54,10 +54,9 @@ faqs:
           <a href="/contact/" class="sl-btn sl-btn--primary">Ask about an audit</a>
           <a href="#how-it-works" class="sl-btn sl-btn--outline">How it works</a>
         </div>
-        <p class="sl-hero__bio">I'm Andrew Gloyns, an independent SEO and AI search consultant with 15+ years' experience. I lead organic and AI search strategy for brands including Bupa, Movember and SEEK, and I read every answer in the audit myself.</p>
+        <div class="sl-hero__bio sl-hero__bio--face"><img class="sl-hero__face" src="/images/andrew-gloyns-face.webp" alt="Andrew Gloyns" width="64" height="64"><p>I'm Andrew Gloyns, an independent SEO and AI search consultant with 15+ years' experience. I lead organic and AI search strategy for brands including Bupa, Movember and SEEK, and I read every answer in the audit myself.</p></div>
       </div>
-      <div class="sl-hero__media">
-        <img class="sl-hero__photo" src="/images/andrew-gloyns.webp" alt="Andrew Gloyns, AI search consultant" width="669" height="792" fetchpriority="high">
+      <div class="sl-hero__media sl-hero__media--visual">
         <div class="sl-hero__chart sl-answer" aria-hidden="true">
           <div class="sl-hero__chart-head"><strong>ChatGPT</strong><span>Example answer</span></div>
           <p class="sl-answer__prompt">Best project management tool for a small agency?</p>

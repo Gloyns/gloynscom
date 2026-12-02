@@ -47,10 +47,9 @@ faqs:
           <a href="/contact/" class="sl-btn sl-btn--primary">Talk to me about AI search</a>
           <a href="#how-it-works" class="sl-btn sl-btn--outline">How I work</a>
         </div>
-        <p class="sl-hero__bio">I'm Andrew Gloyns, an independent SEO and AI search consultant with 15+ years' experience. I'm currently working with leading Australian brands to understand how AI talks about them, using my own AI visibility platform built around each brand's market.</p>
+        <div class="sl-hero__bio sl-hero__bio--face"><img class="sl-hero__face" src="/images/andrew-gloyns-face.webp" alt="Andrew Gloyns" width="64" height="64"><p>I'm Andrew Gloyns, an independent SEO and AI search consultant with 15+ years' experience. I'm currently working with leading Australian brands to understand how AI talks about them, using my own AI visibility platform built around each brand's market.</p></div>
       </div>
-      <div class="sl-hero__media">
-        <img class="sl-hero__photo" src="/images/andrew-gloyns.webp" alt="Andrew Gloyns, AI search visibility consultant" width="669" height="792" fetchpriority="high">
+      <div class="sl-hero__media sl-hero__media--visual">
         <div class="sl-hero__chart sl-rank" aria-hidden="true">
           <div class="sl-hero__chart-head"><strong>Recommended in AI answers</strong><span>Example</span></div>
           <div class="sl-rank__row"><span>Competitor A</span><i style="width: 88%"></i></div>
