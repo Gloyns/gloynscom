@@ -61,6 +61,11 @@
 <link rel="preload" href="https://unpkg.com/bluesky-comments@latest/dist/bluesky-comments.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://unpkg.com/bluesky-comments@latest/dist/bluesky-comments.css"></noscript>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="0261cf6c-c50c-4759-a37d-eb02a2601f6d"></script>
+{% comment %} visibility. web analytics: off until both values are set in _config.yml {% endcomment %}
+{% if site.visibility_analytics.collector and site.visibility_analytics.site_id %}
+{% if page.url == "/404.html" %}<meta name="v-status" content="404">{% endif %}
+<script defer src="{{ site.visibility_analytics.collector }}/v.js" data-site="{{ site.visibility_analytics.site_id }}"></script>
+{% endif %}
 
 {% include schema.html %}
 
