@@ -852,3 +852,71 @@
 }
 
 .sl-faq__intro .sl-muted + .sl-muted { margin-top: 12px; }
+
+/* Homepage: problem-led route cards */
+.sl-card--link {
+  text-decoration: none;
+  color: inherit;
+  transition: $global-transition;
+
+  &:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+
+    .sl-card__more::after { transform: translateX(4px); }
+  }
+}
+
+.sl-card__more {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--primary-color);
+
+  &::after {
+    content: "\2192";
+    display: inline-block;
+    margin-left: 6px;
+    transition: transform .2s ease;
+  }
+}
+
+.sl-route-rank {
+  height: 60px;
+
+  .sl-rank__row:first-child { margin-top: 8px; }
+}
+
+.sl-route-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 6px;
+  height: 60px;
+}
+
+.sl-route-team {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 60px;
+
+  i {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #c9d3d6;
+  }
+
+  i.is-you { width: 40px; height: 40px; background: var(--primary-color); }
+}
+
+.sl-note a,
+.sl-dark__intro a {
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+.sl-dark__intro a { color: #8fd0d6; }
+

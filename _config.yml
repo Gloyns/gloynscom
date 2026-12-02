@@ -61,3 +61,8 @@ sass:
 visibility_analytics:
   collector: ""   # e.g. https://your-collector-domain
   site_id: ""     # the site's ID from the snippet
+
+# Not part of the website
+exclude:
+  - scripts
+  - workflows
