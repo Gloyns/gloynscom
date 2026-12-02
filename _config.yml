@@ -55,3 +55,9 @@ defaults:
 sass:
   sass_dir: _sass
   style: compressed
+
+# visibility. web analytics (first-party, cookieless). Both values come from the
+# Web analytics > Setup screen in visibility. Leave blank to switch the tag off.
+visibility_analytics:
+  collector: ""   # e.g. https://your-collector-domain
+  site_id: ""     # the site's ID from the snippet

@@ -9,7 +9,7 @@ permalink: /privacy/
   <div class="contact-hero" style="padding-bottom:0;">
     <div class="contact-hero__left">
       <h1 class="contact-hero__title">Privacy Policy</h1>
-      <p class="contact-hero__description">Last updated: April 2026</p>
+      <p class="contact-hero__description">Last updated: December 2026</p>
     </div>
   </div>
 </div>
@@ -39,13 +39,13 @@ We use this information solely to respond to your enquiry. We do not add you to 
 
 ### Website analytics
 
-We use Overtracking (overtracking.com), a privacy-focused analytics tool, to understand how visitors use our website. Overtracking operates in cookieless mode, meaning:
+We measure how visitors use this website with our own privacy-focused analytics, which runs on our own servers, and with Umami (umami.is), a privacy-focused analytics service. Both work without cookies, meaning:
 
-- No cookies are placed on your device
-- No personal data (such as IP addresses or device identifiers) is collected or stored
-- Your visit cannot be tracked across other websites
+- No cookies are placed on your device and nothing is stored in your browser
+- Your IP address is used briefly to estimate your country and to filter out automated traffic, and is then discarded; it is never stored
+- Visits are counted with an identifier that changes every day, so your visit cannot be followed from one day to the next or across other websites
 
-The data collected by Overtracking is aggregate and anonymous - it tells us things like which pages are visited most often and general traffic volumes. It does not identify you as an individual.
+The data collected is aggregate and anonymous. It tells us things like which pages are visited most often, where visitors come from, how far down a page people scroll, which links and buttons are clicked, and how quickly pages load. It does not identify you as an individual.
 
 ### Email communications
 
