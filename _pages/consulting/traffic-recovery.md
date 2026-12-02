@@ -12,7 +12,7 @@ client_logos:
   - name: SEEK
     image: /images/seek-logo-f.webp
   - name: Bupa
-    image: /images/bupa-logo-f.webp
+    image: /images/bupa-logo-f2.webp
   - name: Movember
     image: /images/movember-logo-f.webp
   - name: Victorian Government
