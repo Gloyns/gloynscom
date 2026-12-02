@@ -100,7 +100,7 @@ valueprop__items:
 services:
   enable: true
   services__title: "How I can help"
-  services__footnote: "Also available: <a href='/consulting/adhoc/'>adhoc consulting</a> (hourly) · <a href='/consulting/expert-witness/'>SEO expert witness</a>"
+  services__footnote: "Also available: a one-off <a href='/consulting/ai-visibility-audit/'>AI visibility audit</a> · <a href='/consulting/adhoc/'>adhoc consulting</a> (hourly) · <a href='/consulting/expert-witness/'>SEO expert witness</a>"
 
 service__items:
   - badge: "Retainer"

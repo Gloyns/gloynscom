@@ -196,7 +196,7 @@ service_description: "Answer engine optimisation (AEO) and generative engine opt
       </details>
       <details class="service-faq__item">
         <summary class="service-faq__question">How is an engagement structured?</summary>
-        <p class="service-faq__answer">Most clients start with an AI visibility audit - a fixed-scope piece covering where you appear, the narrative AI systems hold about you, and a prioritised roadmap. From there it's either a retainer (I run the programme) or your team executes with periodic check-ins.</p>
+        <p class="service-faq__answer">Most clients start with an <a href="/consulting/ai-visibility-audit/">AI visibility audit</a> - a fixed-scope piece covering where you appear, the narrative AI systems hold about you, and a prioritised roadmap. From there it's either a retainer (I run the programme) or your team executes with periodic check-ins.</p>
       </details>
       <details class="service-faq__item">
         <summary class="service-faq__question">Do you work outside Australia?</summary>
