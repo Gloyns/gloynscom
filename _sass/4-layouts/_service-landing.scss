@@ -538,8 +538,7 @@
   @media (max-width: $tablet) { margin-top: 56px; font-size: 26px; }
 }
 
-.sl-cols--four {
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+.sl-cols--stances {
   margin-top: 32px;
 }
 

@@ -2,7 +2,7 @@
 layout: default
 title: AI Search Visibility
 seo_title: "AI Search Visibility Consultant (AEO/GEO) | Andrew Gloyns"
-description: "Is AI recommending your competitors instead of you? I find out what ChatGPT, Gemini and AI Overviews say about your brand, and what to do about it."
+description: "Is AI recommending your competitors instead of you? I find out what ChatGPT, Claude and Google's AI Mode say about your brand, and what to do about it."
 image: /images/andrew-gloyns.jpg
 permalink: /consulting/ai-search-visibility/
 service_name: "AI Search Visibility Consulting"
@@ -21,7 +21,7 @@ client_logos:
     image: /images/anz-logo-f.webp
 faqs:
   - q: "What does an AI search consultant do?"
-    a: "I work out how AI platforms like ChatGPT, Gemini, Perplexity and Google's AI Overviews and AI Mode talk about your brand: how often they recommend you, who they recommend instead, what they say about you and where that comes from. Then I give your team and agency a prioritised plan to change it, and a way to measure whether it's working."
+    a: "I work out how AI platforms like ChatGPT, Claude and Google's AI Mode and AI Overviews talk about your brand: how often they recommend you, who they recommend instead, what they say about you and where that comes from. Then I give your team and agency a prioritised plan to change it, and a way to measure whether it's working."
   - q: "Is GEO or AEO different from SEO?"
     a: "Mostly, no. GEO and AEO are the industry's labels for the same work, and it's roughly 90% the user-first SEO I've always practised. The brands AI recommends tend to be the ones that built real authority over time. What's new is how much the story told about your brand across the web matters, and how you measure it."
   - q: "How do you measure AI search visibility?"
@@ -41,13 +41,13 @@ faqs:
     <div class="sl-hero__inner">
       <div class="sl-hero__text">
         <h1 class="sl-hero__title">Is AI recommending your competitors instead of you?</h1>
-        <p class="sl-hero__lead">Your customers are asking ChatGPT, Gemini and Google's AI Mode who to trust. Your CEO is asking what your AI strategy is. And your agency is probably pitching you a new GEO retainer.</p>
+        <p class="sl-hero__lead">Your customers are asking ChatGPT, Claude and Google's AI Mode who to trust. Your CEO is asking what your AI strategy is. And your agency is probably pitching you a new GEO retainer.</p>
         <p class="sl-hero__lead">I'll show you what AI is saying about your brand, who it recommends instead, and what to actually do about it.</p>
         <div class="sl-hero__buttons">
           <a href="/contact/" class="sl-btn sl-btn--primary">Talk to me about AI search</a>
           <a href="#how-it-works" class="sl-btn sl-btn--outline">How I work</a>
         </div>
-        <p class="sl-hero__bio">I'm Andrew Gloyns, an independent SEO and AI search consultant with 15+ years' experience. I'm currently working with Bupa and Movember on their AI search visibility, using my own AI visibility platform built around each brand's market.</p>
+        <p class="sl-hero__bio">I'm Andrew Gloyns, an independent SEO and AI search consultant with 15+ years' experience. I'm currently working with leading Australian brands to understand how AI talks about them, using my own AI visibility platform built around each brand's market.</p>
       </div>
       <div class="sl-hero__media">
         <img class="sl-hero__photo" src="/images/andrew-gloyns.webp" alt="Andrew Gloyns, AI search visibility consultant" width="669" height="792" fetchpriority="high">
@@ -114,7 +114,7 @@ faqs:
       </div>
     </div>
     <h2 class="sl-title sl-title--sub">How I look at AI search</h2>
-    <div class="sl-cols sl-cols--four">
+    <div class="sl-cols sl-cols--stances">
       <div>
         <h3>Being named isn't being recommended</h3>
         <p class="sl-muted">Visibility is a headline number. What matters is how often AI recommends you over the competitors you actually lose business to.</p>
@@ -127,10 +127,6 @@ faqs:
         <h3>Measure influence, not clicks</h3>
         <p class="sl-muted">AI rarely sends a click. So I measure its influence against brand search, direct and paid, rather than chasing attribution that isn't there.</p>
       </div>
-      <div>
-        <h3>Don't make content AI can write itself</h3>
-        <p class="sl-muted">If AI can generate the answer, don't pay to produce it. Put the effort into your own data, real stories and what AI says about your brand.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -138,13 +134,13 @@ faqs:
 <section class="sl-section sl-dark">
   <div class="container">
     <div class="sl-dark__head">
-      <h2 class="sl-title">Off-the-shelf AI trackers give you generic prompts. Mine is built around your business.</h2>
-      <p class="sl-dark__intro">Tools like Profound and Peec track a standard set of prompts. I built my own AI visibility platform so it can be set up around your market: your personas, your competitors and the questions your customers ask, in every market you sell into.</p>
+      <h2 class="sl-title">Off-the-shelf AI trackers are built for everyone. Mine is built around your business.</h2>
+      <p class="sl-dark__intro">Tools like Profound and Peec cater for the masses, so how much of what they recommend you can actually implement is limited. I built my own AI visibility platform, and my clients get exclusive use of it. We're not limited on prompts, so we can track a much wider spread of questions and move faster.</p>
     </div>
     <ul class="sl-platform">
-      <li><h3>Prompts for each persona and market</h3><p>Built from how your customers actually search and ask, not a generic list.</p></li>
-      <li><h3>Recommendation rate against real competitors</h3><p>Who AI recommends instead of you, and how that changes over time.</p></li>
-      <li><h3>The sources behind the answers</h3><p>The sites and pages AI draws on for your category, so you know where to focus.</p></li>
+      <li><h3>The AI platforms your customers use</h3><p>ChatGPT, Google AI Mode and AI Overviews, and Claude. The mix changes by market and by client.</p></li>
+      <li><h3>No limit on prompts</h3><p>A much wider spread of questions, built for each persona and market you sell into.</p></li>
+      <li><h3>Recommendation rate against real competitors</h3><p>Who AI recommends instead of you, and the sources it draws on to decide.</p></li>
       <li><h3>Reported alongside search</h3><p>AI search sits next to your organic and paid search data, in one report.</p></li>
     </ul>
   </div>
