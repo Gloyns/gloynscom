@@ -11,7 +11,7 @@ faqs:
   - q: "What does an SEO expert witness do?"
     a: "An SEO expert witness provides independent, authoritative analysis for SEO and organic search related matters - helping legal teams understand what happened, why, and what the standard of practice requires. That can include an initial case assessment, formal expert reports, rebuttal of opposing expert reports, and depositions, cross-examination and court appearances."
   - q: "What matters can an SEO expert witness assist with?"
-    a: "Brand misuse in SEO, algorithm-related traffic loss claims, SEO malpractice or negligence, domain and IP disputes, commercial agreement terminations, and damages quantification."
+    a: "Brand misuse in SEO, algorithm-related traffic loss claims, SEO malpractice or negligence, domain and IP disputes, and commercial agreement terminations."
   - q: "How are expert reports structured?"
     a: "A formal expert report sets out the analysis, methodology, and conclusions - structured to meet court requirements and written to be understood by non-technical readers without sacrificing accuracy. My obligation is to the court and to the accurate representation of search industry standards, not the client's desired outcome."
 ---
@@ -38,7 +38,6 @@ faqs:
           <li>SEO malpractice or negligence</li>
           <li>Domain and IP disputes</li>
           <li>Commercial agreement terminations</li>
-          <li>Damages quantification</li>
         </ul>
       </div>
     </div>
