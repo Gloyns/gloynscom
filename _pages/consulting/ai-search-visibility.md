@@ -1,215 +1,222 @@
 ---
 layout: default
 title: AI Search Visibility
-seo_title: "AI Search Visibility Consultant (AEO/GEO) - Andrew Gloyns, Melbourne"
-description: "Independent AI search consultant helping brands get cited and recommended in ChatGPT and Google's AI Overviews and AI Mode. AEO/GEO strategy, measurement and narrative analysis. Melbourne, Australia."
+seo_title: "AI Search Visibility Consultant (AEO/GEO) | Andrew Gloyns"
+description: "Is AI recommending your competitors instead of you? I find out what ChatGPT and Google's AI Mode say about your brand, and what to do about it."
+image: /images/andrew-gloyns.jpg
 permalink: /consulting/ai-search-visibility/
 service_name: "AI Search Visibility Consulting"
 service_type: "AI Search Consulting (AEO/GEO)"
-service_description: "Answer engine optimisation (AEO) and generative engine optimisation (GEO) consulting - audits, strategy, measurement."
+service_description: "Independent AI search consulting for marketing leaders: how often AI platforms recommend your brand against competitors, the story they tell about you, how to measure and report it, and a prioritised plan for your team and agency."
+client_logos:
+  - name: SEEK
+    image: /images/seek-logo-f.webp
+  - name: Bupa
+    image: /images/bupa-logo-f2.webp
+  - name: Movember
+    image: /images/movember-logo-f.webp
+  - name: Victorian Government
+    image: /images/vic-gov-logo-f.webp
+  - name: ANZ
+    image: /images/anz-logo-f.webp
+faqs:
+  - q: "What does an AI search consultant do?"
+    a: "I work out how ChatGPT and Google's AI Mode and AI Overviews talk about your brand: how often they recommend you, who they recommend instead, what they say about you and where that comes from. Then I give your team and agency a prioritised plan to change it, and a way to measure whether it's working."
+  - q: "Is GEO or AEO different from SEO?"
+    a: "Mostly, no. GEO and AEO are the industry's labels for the same work, and it's roughly 90% the user-first SEO I've always practised. The brands AI recommends tend to be the ones that built real authority over time. What's new is how much the story told about your brand across the web matters, and how you measure it."
+  - q: "How do you measure AI search visibility?"
+    a: "Being named isn't being recommended, so I track how often AI recommends you against the competitors you actually lose business to. I set it up like a brand survey, with prompts for each persona, use case and market, and track the sources AI draws on. That gives you a baseline and a clear view of whether the work is moving things."
+  - q: "How do I report AI search impact to the board?"
+    a: "AI rarely sends a click, so last-click attribution undersells it. I report recommendation rate and share against competitors, then look at how that moves with brand search, direct traffic and paid search. It's closer to how you'd report brand health than a performance channel, and it's a story leadership can follow."
+  - q: "Our agency is pitching GEO. How do we know if it's worth it?"
+    a: "Ask what they'll measure, against which competitors, and how it connects to the SEO work you already pay for. If the answer is a new set of tactics bolted on to the side, be cautious. I'm often brought in as an independent second opinion on exactly this, and I'm happy to work with your agency on the plan."
+  - q: "How does an engagement work?"
+    a: "Most clients start with an <a href=\"/consulting/ai-visibility-audit/\">AI visibility audit</a>, which sets the baseline and gives you a prioritised roadmap. From there I either run the program alongside your team, or your team and agency deliver it with regular check-ins and ongoing tracking on my platform. Every brand and market is different, so I quote once I understand yours."
 ---
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What does an AI search consultant do?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "An AI search consultant helps your brand appear - and appear accurately - in AI-generated answers in ChatGPT and Google's AI Overviews and AI Mode. In practice that means auditing where you currently show up, analysing why competitors are being cited instead of you, fixing the content and brand-authority gaps, and setting up measurement so you can see what's shifting."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is this the same as GEO or AEO?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes - generative engine optimisation (GEO) and answer engine optimisation (AEO) are the industry's labels for the same work. I tend to say AI search visibility because clients care about the outcome, not the acronym. My view: it's roughly 90% the user-first SEO I've always practised, with new considerations around brand narrative and measurement."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you measure AI search visibility?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "I track how often a brand is mentioned, cited and recommended in ChatGPT and Google's AI Overviews and AI Mode for the prompts that matter to its category - alongside sentiment and the sources AI systems are drawing from. That gives us a baseline, and a way to see whether the work is moving the numbers."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How is an engagement structured?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most clients start with an AI visibility audit - a fixed-scope piece covering where you appear, the narrative AI systems hold about you, and a prioritised roadmap. From there it's either a retainer (I run the programme) or your team executes with periodic check-ins."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you work outside Australia?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. I'm based in Melbourne and most clients are Australian, but the work is remote-friendly and I've delivered for brands across APAC."
-      }
-    }
-  ]
-}
-</script>
+<div class="sl">
 
-<div class="container animate">
-  <div class="service-breadcrumb"><a href="/consulting/">Services</a> / AI Search Visibility</div>
-  <div class="service-hero">
-    <div class="service-hero__left">
-      <h1 class="service-hero__title">AI Search Visibility Consulting</h1>
-      <p class="service-hero__subline">AEO, GEO, or whatever you want to call it - I call it AI Search, because it covers every platform. I help your brand become more visible, and more likely to be recommended, in the answers AI platforms give your customers.</p>
-      <p class="service-hero__description">Strong SEO doesn't always translate to AI platforms. Google rewards signals that AI systems don't weight the same way - AI platforms lean far more on context, brand authority, and how your brand is portrayed across the web. Often the work is stepping back and asking whether the story your brand tells is coherent and credible everywhere AI systems are listening.</p>
-      <div class="service-hero__buttons">
-        <a href="/contact/" class="service-hero__btn service-hero__btn--primary">Get in touch</a>
-        <a href="/about/" class="service-hero__btn service-hero__btn--secondary">About Andrew</a>
-      </div>
-    </div>
-    <div class="service-hero__right">
-      <div class="service-hero__sidebar">
-        <span class="service-hero__sidebar-title">Platforms I work across</span>
-        <ul class="service-hero__sidebar-list">
-          <li>Google AI Overviews</li>
-          <li>Google AI Mode</li>
-          <li>ChatGPT</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="container animate">
-  <div class="service-content">
-    <h3 class="service-content__title">Is GEO / AEO just good SEO?</h3>
-    <div class="service-content__text">
-      <p>Mostly, yes. The brands showing up in AI answers aren't the ones who are doing anything special for these platforms. They're the ones who've been building genuine authority over time. What's changing is the search surface rather than the underlying principle.</p>
-      <p>That said, AI search does introduce some new considerations. The narrative your brand has built through your own content, coverage and how others talk about you matters more than it ever did in traditional search. Formatting matters too - AI systems reward content where the core information is clearly structured and easy to extract.</p>
-    </div>
-    <blockquote class="service-quote">
-      <p>Part of what I do is help brands understand the story AI systems are telling about them - positive or negative, where that sentiment comes from, and how to influence it when it's not aligned with how the brand wants to be seen.</p>
-    </blockquote>
-  </div>
-</div>
-
-<div class="container animate">
-  <div class="service-content service-content--tinted">
-    <h3 class="service-content__title">What AI search visibility consulting looks like</h3>
-    <div class="service-grid">
-      <div class="service-grid__card">
-        <span class="service-grid__number">01</span>
-        <h4 class="service-grid__card-title">AI visibility and narrative audit</h4>
-        <p class="service-grid__card-desc">Where your brand appears across AI surfaces, what's being said, and whether the narrative aligns with how you want to be seen.</p>
-      </div>
-      <div class="service-grid__card">
-        <span class="service-grid__number">02</span>
-        <h4 class="service-grid__card-title">Content and brand authority analysis</h4>
-        <p class="service-grid__card-desc">Whether your content and broader web presence gives AI systems the context they need to surface and represent you accurately.</p>
-      </div>
-      <div class="service-grid__card">
-        <span class="service-grid__number">03</span>
-        <h4 class="service-grid__card-title">Strategy and priorities</h4>
-        <p class="service-grid__card-desc">A clear roadmap of what to improve, what to create, and where to focus ordered by impact, mapped to your team's capacity.</p>
-      </div>
-      <div class="service-grid__card">
-        <span class="service-grid__number">04</span>
-        <h4 class="service-grid__card-title">Ongoing measurement</h4>
-        <p class="service-grid__card-desc">Setting up the right tracking so we can see what's shifting in ChatGPT and Google's AI answers and iterate based on what we find.</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="container animate">
-  <div class="service-content">
-    <h3 class="service-content__title">For brands who take their search presence seriously.</h3>
-    <div class="service-audience">
-      <div class="service-audience__card">
-        <h4 class="service-audience__card-title">Brands strong in Google but not in AI search</h4>
-        <p class="service-audience__card-desc">You're ranking well traditionally but not surfacing in AI responses. The gap is usually in brand authority, context signals, and how the brand is represented across the web.</p>
-      </div>
-      <div class="service-audience__card">
-        <h4 class="service-audience__card-title">Brands wanting to understand the narrative</h4>
-        <p class="service-audience__card-desc">You want to know what AI systems are saying about your brand and where that sentiment comes from so you can shape it.</p>
-      </div>
-      <div class="service-audience__card">
-        <h4 class="service-audience__card-title">Businesses losing traffic to AI answers</h4>
-        <p class="service-audience__card-desc">Organic traffic is declining as AI intercepts queries. The response is to be the source AI surfaces rather than fight it.</p>
-      </div>
-      <div class="service-audience__card">
-        <h4 class="service-audience__card-title">Creative agencies</h4>
-        <p class="service-audience__card-desc">Your clients are asking about AI search and you need a senior expert to bring in. I work transparently alongside your team.</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="service-proof animate">
+<section class="sl-hero">
   <div class="container">
-    <div class="service-proof__inner">
-      <div class="service-proof__left">
-        <h3 class="service-proof__title">I've been working on this longer than the label existed.</h3>
-        <div class="service-proof__text">
-          <p>User intent, content depth, and brand authority have always been the foundations of how I approach SEO. What I'm finding is that clients who've been built on these principles are already well positioned in AI search because it turns out this approach makes sense for SEO, AEO, and your complete web presence. You're not optimising for a single platform - you're optimising for the brand and the user, and that approach holds wherever search goes next.</p>
+    <div class="sl-hero__inner">
+      <div class="sl-hero__text">
+        <h1 class="sl-hero__title">Is AI recommending your competitors instead of you?</h1>
+        <p class="sl-hero__lead">Your customers are asking ChatGPT and Google's AI Mode who to trust. Your CEO is asking what your AI strategy is. And your agency is probably pitching you a new GEO retainer.</p>
+        <p class="sl-hero__lead">I'll show you what AI is saying about your brand, who it recommends instead, and what to actually do about it.</p>
+        <div class="sl-hero__buttons">
+          <a href="/contact/" class="sl-btn sl-btn--primary">Talk to me about AI search</a>
+          <a href="#how-it-works" class="sl-btn sl-btn--outline">How I work</a>
         </div>
+        <p class="sl-hero__bio">I'm Andrew Gloyns, an independent SEO and AI search consultant with 15+ years' experience. I'm currently working with leading Australian brands to understand how AI talks about them, using my own AI visibility platform built around each brand's market.</p>
       </div>
-      <div class="service-proof__right">
-        <div class="service-proof__card">
-          <span class="service-proof__card-label">Currently working with</span>
-          <p class="service-proof__card-text">Bupa and Movember on AI search visibility strategy</p>
-        </div>
-        <div class="service-proof__card">
-          <span class="service-proof__card-label">Industry recognition</span>
-          <p class="service-proof__card-text">Judge, Global Search Awards & APAC Search Awards</p>
-        </div>
-        <div class="service-proof__card">
-          <span class="service-proof__card-label">Published thinking</span>
-          <p class="service-proof__card-text"><a href="/blog/is-geo-aeo-just-user-first-seo/">My take: is GEO/AEO anything new?</a></p>
+      <div class="sl-hero__media">
+        <img class="sl-hero__photo" src="/images/andrew-gloyns.webp" alt="Andrew Gloyns, AI search visibility consultant" width="669" height="792" fetchpriority="high">
+        <div class="sl-hero__chart sl-rank" aria-hidden="true">
+          <div class="sl-hero__chart-head"><strong>Recommended in AI answers</strong><span>Example</span></div>
+          <div class="sl-rank__row"><span>Competitor A</span><i style="width: 88%"></i></div>
+          <div class="sl-rank__row"><span>Competitor B</span><i style="width: 62%"></i></div>
+          <div class="sl-rank__row sl-rank__row--you"><span>Your brand</span><i style="width: 24%"></i></div>
+          <div class="sl-rank__row"><span>Competitor C</span><i style="width: 16%"></i></div>
         </div>
       </div>
     </div>
   </div>
-</div>
+</section>
 
-<div class="container animate">
-  <div class="service-content">
-    <h3 class="service-content__title">Common questions</h3>
-    <div class="service-faq">
-      <details class="service-faq__item">
-        <summary class="service-faq__question">What does an AI search consultant do?</summary>
-        <p class="service-faq__answer">An AI search consultant helps your brand appear - and appear accurately - in AI-generated answers in ChatGPT and Google's AI Overviews and AI Mode. In practice that means auditing where you currently show up, analysing why competitors are being cited instead of you, fixing the content and brand-authority gaps, and setting up measurement so you can see what's shifting.</p>
-      </details>
-      <details class="service-faq__item">
-        <summary class="service-faq__question">Is this the same as GEO or AEO?</summary>
-        <p class="service-faq__answer">Yes - generative engine optimisation (GEO) and answer engine optimisation (AEO) are the industry's labels for the same work. I tend to say AI search visibility because clients care about the outcome, not the acronym. My view: it's roughly 90% the user-first SEO I've always practised, with new considerations around brand narrative and measurement.</p>
-      </details>
-      <details class="service-faq__item">
-        <summary class="service-faq__question">How do you measure AI search visibility?</summary>
-        <p class="service-faq__answer">I track how often a brand is mentioned, cited and recommended in ChatGPT and Google's AI Overviews and AI Mode for the prompts that matter to its category - alongside sentiment and the sources AI systems are drawing from. That gives us a baseline, and a way to see whether the work is moving the numbers.</p>
-      </details>
-      <details class="service-faq__item">
-        <summary class="service-faq__question">How is an engagement structured?</summary>
-        <p class="service-faq__answer">Most clients start with an <a href="/consulting/ai-visibility-audit/">AI visibility audit</a> - a fixed-scope piece covering where you appear, the narrative AI systems hold about you, and a prioritised roadmap. From there it's either a retainer (I run the programme) or your team executes with periodic check-ins.</p>
-      </details>
-      <details class="service-faq__item">
-        <summary class="service-faq__question">Do you work outside Australia?</summary>
-        <p class="service-faq__answer">Yes. I'm based in Melbourne and most clients are Australian, but the work is remote-friendly and I've delivered for brands across APAC.</p>
-      </details>
+<section class="sl-logos" aria-label="Clients">
+  <div class="container">
+    <div class="sl-logos__inner">
+      <p class="sl-logos__label">Trusted by the best</p>
+      <ul class="sl-logos__list">
+        {% for logo in page.client_logos %}<li><img class="sl-logos__image" src="{{ logo.image }}" alt="{{ logo.name }}" width="112" height="56" loading="lazy"></li>{% endfor %}
+      </ul>
     </div>
   </div>
-</div>
+</section>
 
-<div class="container animate">
-  <div class="service-cta">
-    <div class="service-cta__inner">
-      <h3 class="service-cta__title">Want to talk about your AI search visibility?</h3>
-      <div class="service-cta__buttons">
-        <a href="/contact/" class="service-hero__btn service-hero__btn--primary">Get in touch</a>
+<section class="sl-section sl-section--tight-bottom">
+  <div class="container">
+    <p class="sl-eyebrow">Sound familiar?</p>
+    <h2 class="sl-title">AI search usually lands on a marketing leader's desk in one of three ways.</h2>
+    <div class="sl-cards">
+      <div class="sl-card">
+        <h3 class="sl-card__title">Strong in Google, missing in AI</h3>
+        <p class="sl-card__text">You rank well, but when customers ask AI who to choose, your competitors get named and you don't.</p>
+      </div>
+      <div class="sl-card">
+        <h3 class="sl-card__title">AI is telling the wrong story</h3>
+        <p class="sl-card__text">AI answers describe your brand with outdated, inaccurate or negative information, and nobody knows where it's coming from.</p>
+      </div>
+      <div class="sl-card">
+        <h3 class="sl-card__title">The board wants an AI search plan</h3>
+        <p class="sl-card__text">Leadership is asking what you're doing about AI, and you need an answer that's more than a new acronym and another retainer.</p>
       </div>
     </div>
   </div>
+</section>
+
+<section class="sl-section sl-section--tight-top">
+  <div class="container">
+    <div class="sl-split">
+      <div class="sl-split__text">
+        <h2 class="sl-title">Is it just good SEO? Mostly, yes.</h2>
+        <p class="sl-body">The brands AI recommends are mostly the ones that built real authority over time. That's good news: you don't need to rip everything up and start again.</p>
+        <p class="sl-body">What's new is how much the story told about your brand across the web matters, and that you need a different way to measure it. I've been working this way longer than the label has existed.</p>
+      </div>
+      <div class="sl-questions">
+        <p class="sl-questions__intro">Every engagement answers four questions</p>
+        <ol>
+          <li><span>01</span>Is AI hurting us, and helping our competitors?</li>
+          <li><span>02</span>What story does AI tell about our brand?</li>
+          <li><span>03</span>How do I measure it and report it upwards?</li>
+          <li><span>04</span>What should my team and agency actually do?</li>
+        </ol>
+      </div>
+    </div>
+    <h2 class="sl-title sl-title--sub">How I look at AI search</h2>
+    <div class="sl-cols sl-cols--stances">
+      <div>
+        <h3>Being named isn't being recommended</h3>
+        <p class="sl-muted">Visibility is a headline number. What matters is how often AI recommends you over the competitors you actually lose business to.</p>
+      </div>
+      <div>
+        <h3>Treat it like a brand survey</h3>
+        <p class="sl-muted">I track AI the way you'd run brand research: by persona, use case and market, with the questions your real customers ask.</p>
+      </div>
+      <div>
+        <h3>Measure influence, not clicks</h3>
+        <p class="sl-muted">AI rarely sends a click. So I measure its influence against brand search, direct and paid, rather than chasing attribution that isn't there.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sl-section sl-dark">
+  <div class="container">
+    <div class="sl-dark__head">
+      <h2 class="sl-title">Off-the-shelf AI trackers are built for everyone. Mine is built around your business.</h2>
+      <p class="sl-dark__intro">Tools like Profound and Peec cater for the masses, so how much of what they recommend you can actually implement is limited. I built my own AI visibility platform, and my clients get exclusive use of it. We're not limited on prompts, so we can track a much wider spread of questions and move faster.</p>
+    </div>
+    <ul class="sl-platform">
+      <li><h3>The AI platforms your customers use</h3><p>ChatGPT, and Google's AI Mode and AI Overviews, set up for each market you sell into.</p></li>
+      <li><h3>No limit on prompts</h3><p>A much wider spread of questions, built for each persona and market you sell into.</p></li>
+      <li><h3>Recommendation rate against real competitors</h3><p>Who AI recommends instead of you, and the sources it draws on to decide.</p></li>
+      <li><h3>Reported alongside search</h3><p>AI search sits next to your organic and paid search data, in one report.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sl-section" id="how-it-works">
+  <div class="container">
+    <p class="sl-eyebrow">How an engagement works</p>
+    <h2 class="sl-title">Start with a baseline, then a plan your team and agency can deliver.</h2>
+    <div class="sl-how">
+      <ol class="sl-steps">
+        <li class="sl-step"><span class="sl-step__num">1</span><div><h3>A first conversation</h3><p class="sl-muted">Your market, your competitors and what leadership is asking for. I'll tell you what an audit would cover and what it would cost.</p></div></li>
+        <li class="sl-step"><span class="sl-step__num">2</span><div><h3>AI visibility and narrative audit</h3><p class="sl-muted">Where you appear, how you're described, who's recommended instead, and where that story comes from. <a href="/consulting/ai-visibility-audit/">More on the audit</a></p></div></li>
+        <li class="sl-step"><span class="sl-step__num">3</span><div><h3>A roadmap</h3><p class="sl-muted">What to fix, what to create and what to stop doing, ordered by impact and mapped to your team and agency.</p></div></li>
+        <li class="sl-step"><span class="sl-step__num">4</span><div><h3>Ongoing tracking</h3><p class="sl-muted">Tracked on my platform and reported in a way you can take to the board.</p></div></li>
+      </ol>
+      <div class="sl-deliverables">
+        <h3>What you get</h3>
+        <ul>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#006d77" stroke-width="2.5" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>A baseline of how often AI recommends you against competitors, by persona and market</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#006d77" stroke-width="2.5" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>The story AI tells about your brand, and the sources behind it</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#006d77" stroke-width="2.5" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>Clear recommendations for your content, PR, product and development teams</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#006d77" stroke-width="2.5" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>A way to report AI search impact upwards</li>
+        </ul>
+        <p class="sl-deliverables__price">Every brand and market is different, so I quote once I understand yours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sl-section sl-section--alt">
+  <div class="container">
+    <p class="sl-eyebrow">An independent view</p>
+    <h2 class="sl-title">AI search works best built into what you already do.</h2>
+    <div class="sl-cards">
+      <div class="sl-card">
+        <h3 class="sl-card__title">Directly with your team</h3>
+        <p class="sl-card__text">Marketing, brand, content and product together, so AI search becomes part of how you work rather than a side project.</p>
+      </div>
+      <div class="sl-card">
+        <h3 class="sl-card__title">Alongside your agency</h3>
+        <p class="sl-card__text">An independent second opinion on what your agency is proposing, and help getting the plan right.</p>
+      </div>
+      <div class="sl-card">
+        <h3 class="sl-card__title">Through your existing channels</h3>
+        <p class="sl-card__text">Your best guides and data shouldn't only live on the website. I help teams get them in front of customers through the emails and comms they already send.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sl-section">
+  <div class="container">
+    <div class="sl-faq">
+      <div class="sl-faq__intro">
+        <h2 class="sl-title">Questions marketing leaders ask about AI search</h2>
+        <p class="sl-muted">Something else on your mind? <a href="/contact/">Ask me directly.</a></p>
+        <p class="sl-muted">My take on the labels: <a href="/blog/is-geo-aeo-just-user-first-seo/">is GEO/AEO anything new?</a></p>
+      </div>
+      <div class="sl-faq__list">
+        {% for f in page.faqs %}<details{% if forloop.first %} open{% endif %}><summary>{{ f.q }}</summary><p class="sl-faq__answer">{{ f.a }}</p></details>{% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sl-closing">
+  <div class="container">
+    <div class="sl-closing__inner">
+      <div class="sl-closing__text">
+        <h2>Want to know what AI is saying about your brand? Let's talk.</h2>
+        <p>You work with me, nobody else.</p>
+      </div>
+      <a href="/contact/" class="sl-btn sl-btn--light">Talk to me about AI search</a>
+    </div>
+  </div>
+</section>
+
 </div>
