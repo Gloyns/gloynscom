@@ -920,3 +920,74 @@
 
 .sl-dark__intro a { color: #8fd0d6; }
 
+
+/* Site migration: chart legend, URL minis, annotated redirect map */
+.sl-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-top: 12px;
+  font-size: 13px;
+  color: #687385;
+
+  span { display: inline-flex; align-items: center; gap: 8px; }
+
+  &__line {
+    display: inline-block;
+    width: 22px;
+    border-top: 3px solid #006d77;
+
+    &--bad { border-top: 2.5px dashed #b42318; }
+  }
+}
+
+.sl-mini__code {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+
+  span { color: #687385; }
+}
+
+.sl-redirects {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0;
+    padding: 14px 0;
+    border-bottom: 1px solid #eeeeee;
+
+    &:first-child { padding-top: 0; }
+    &:last-child { border-bottom: 0; padding-bottom: 0; }
+  }
+
+  &__urls {
+    min-width: 0;
+    font-family: ui-monospace, Menlo, monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  &__to {
+    display: block;
+    color: #687385;
+
+    &::before { content: "\2192"; margin-right: 6px; }
+  }
+
+  &__status {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 2px;
+    white-space: nowrap;
+  }
+}
