@@ -48,7 +48,7 @@ faqs:
   - q: "Can we keep our agency and still work with you?"
     a: "Yes. A lot of my work is as an independent second opinion alongside an agency. I'm there to work out what happened and what to do next, and I'm happy to work with your agency directly to get the fixes in place."
   - q: "Can you work with our legal team?"
-    a: "Yes. I've worked with law firms to establish what happened to a site's search traffic, when and why, and what it cost. Everything stays confidential. There's more on my <a href=\"/consulting/expert-witness/\">SEO expert witness</a> page."
+    a: "Yes. I've worked with law firms to establish what happened to a site's search traffic, when and why. Everything stays confidential. There's more on my <a href=\"/consulting/expert-witness/\">SEO expert witness</a> page."
 ---
 
 <div class="sl">
@@ -89,7 +89,7 @@ faqs:
 <section class="sl-logos" aria-label="Clients">
   <div class="container">
     <div class="sl-logos__inner">
-      <p class="sl-logos__label">Trusted by the best</p>
+      <p class="sl-logos__label">Trusted by</p>
       <ul class="sl-logos__list">
         {% for logo in page.client_logos %}<li><img class="sl-logos__image" src="{{ logo.image }}" alt="{{ logo.name }}" width="112" height="56" loading="lazy"></li>{% endfor %}
       </ul>
@@ -171,7 +171,7 @@ faqs:
       </div>
       <div class="sl-card">
         <h3 class="sl-card__title">With your lawyers</h3>
-        <p class="sl-card__text">I've worked with law firms to establish what happened, when and why, and what it cost. <a href="/consulting/expert-witness/">SEO expert witness work</a></p>
+        <p class="sl-card__text">I've worked with law firms to establish what happened, when and why. <a href="/consulting/expert-witness/">SEO expert witness work</a></p>
       </div>
     </div>
     <p class="sl-note">Whichever way we work, it stays confidential.</p>

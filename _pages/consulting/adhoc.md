@@ -2,7 +2,7 @@
 layout: default
 title: Adhoc Consulting
 seo_title: "Ad Hoc SEO Consulting - Senior Advice On Demand"
-description: "Direct access to a senior SEO consultant without a retainer. A second opinion or a gnarly technical question, booked by the hour or day."
+description: "Direct access to a senior SEO and AI search consultant without a retainer. A second opinion or a gnarly technical question, answered in a 30 or 60-minute session."
 permalink: /consulting/adhoc/
 service_name: "Adhoc Consulting"
 service_type: "SEO & AI Search Consulting Session"
@@ -19,6 +19,7 @@ service_description: "30 or 60-minute consultations for specific SEO and AI sear
         <a href="{{ site.baseurl }}/contact/" class="service-hero__btn service-hero__btn--teal">Book a consult</a>
         <a href="/about/" class="service-hero__btn service-hero__btn--secondary">About Andrew</a>
       </div>
+      {% include service-byline.html %}
     </div>
     <div class="service-hero__right">
       <div class="service-hero__sidebar">
@@ -38,9 +39,9 @@ service_description: "30 or 60-minute consultations for specific SEO and AI sear
 
 <div class="container animate">
   <div class="service-content">
-    <h3 class="service-content__title">Not every problem needs a full engagement.</h3>
+    <h2 class="service-content__title">Some problems only need an hour.</h2>
     <div class="service-content__text">
-      <p>A lot of search questions can be answered in an hour with the right person. Whether you're a founder who wants to understand whether your agency is doing the right things, a marketing manager trying to make sense of a traffic drop, or an in-house team that needs a sanity check before making a big decision.</p>
+      <p>A lot of search questions can be answered in an hour with the right person. Whether you're a founder who wants to understand whether your agency is doing the right things, a marketing manager trying to make sense of a <a href="/consulting/traffic-recovery/">traffic drop</a>, or an in-house team that needs a sanity check before making a big decision.</p>
       <p>I don't pad time or upsell. You come with a question, I give you the most useful answer I can. If the problem turns out to be bigger than an hour, I'll tell you honestly.</p>
     </div>
     <blockquote class="service-quote">
@@ -51,12 +52,12 @@ service_description: "30 or 60-minute consultations for specific SEO and AI sear
 
 <div class="container animate">
   <div class="service-content service-content--tinted">
-    <h3 class="service-content__title">Simple, direct, no overhead.</h3>
+    <h2 class="service-content__title">Simple, direct, no overhead.</h2>
     <div class="service-grid">
       <div class="service-grid__card">
         <span class="service-grid__number">01</span>
         <h4 class="service-grid__card-title">Book a 30 or 60-minute slot</h4>
-        <p class="service-grid__card-desc">Get in touch to pick a time that works. Slots are available most weeks - I'll confirm within 24 hours.</p>
+        <p class="service-grid__card-desc">Get in touch to pick a time that works. Slots are available most weeks.</p>
       </div>
       <div class="service-grid__card">
         <span class="service-grid__number">02</span>
@@ -79,7 +80,7 @@ service_description: "30 or 60-minute consultations for specific SEO and AI sear
 
 <div class="container animate">
   <div class="service-content">
-    <h3 class="service-content__title">Anyone who needs a straight answer from someone independent.</h3>
+    <h2 class="service-content__title">Anyone who needs a straight answer from someone independent.</h2>
     <div class="service-audience">
       <div class="service-audience__card">
         <h4 class="service-audience__card-title">Founders and CEOs</h4>
@@ -105,9 +106,9 @@ service_description: "30 or 60-minute consultations for specific SEO and AI sear
   <div class="container">
     <div class="service-proof__inner">
       <div class="service-proof__left">
-        <h3 class="service-proof__title">You're talking directly to me, not a team, not an account manager</h3>
+        <h2 class="service-proof__title">You talk directly to me, the whole way through</h2>
         <div class="service-proof__text">
-          <p>Adhoc sessions work because you get <strong>direct access to 15+ years of experience</strong> - not filtered through a junior who's escalating your question. The questions in a one-hour session get the same level of care as the ones I tackle for my retained clients.</p>
+          <p>Adhoc sessions work because you get <strong>direct access to 15+ years of experience</strong>, with nobody in between. The questions in a one-hour session get the same level of care as the ones I tackle for my retained clients.</p>
         </div>
       </div>
       <div class="service-proof__right">
@@ -131,10 +132,9 @@ service_description: "30 or 60-minute consultations for specific SEO and AI sear
 <div class="container animate">
   <div class="service-cta">
     <div class="service-cta__inner">
-      <h3 class="service-cta__title">Have a search question that needs a straight answer?</h3>
+      <h2 class="service-cta__title">Have a search question that needs a straight answer?</h2>
       <div class="service-cta__buttons">
-        <a href="/contact/" class="service-hero__btn service-hero__btn--secondary">Get in touch</a>
-        <a href="{{ site.baseurl }}/contact/" class="service-hero__btn service-hero__btn--teal">Book a consult</a>
+        <a href="/contact/" class="service-hero__btn service-hero__btn--primary">Get in touch</a>
       </div>
     </div>
   </div>

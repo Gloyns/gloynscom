@@ -2,7 +2,7 @@
 layout: default
 title: SEO Strategy
 seo_title: "SEO Strategy Consultant - Andrew Gloyns, Melbourne"
-description: "Senior SEO strategy consulting for brands where organic is a revenue channel, not a checkbox. 15+ years across SEEK, Bupa, News Corp."
+description: "Senior SEO strategy for brands where organic search drives revenue: a prioritised roadmap across Google and AI search. 15+ years with SEEK, Bupa and more."
 permalink: /consulting/seo-strategy/
 service_name: "SEO Strategy Consulting"
 service_type: "SEO Strategy Consulting"
@@ -19,6 +19,7 @@ service_description: "A defined engagement that maps your search landscape acros
         <a href="/contact/" class="service-hero__btn service-hero__btn--primary">Get in touch</a>
         <a href="/about/" class="service-hero__btn service-hero__btn--secondary">About Andrew</a>
       </div>
+      {% include service-byline.html %}
     </div>
     <div class="service-hero__right">
       <div class="service-hero__sidebar">
@@ -37,10 +38,10 @@ service_description: "A defined engagement that maps your search landscape acros
 
 <div class="container animate">
   <div class="service-content">
-    <h3 class="service-content__title">Tactics without direction won't move the needle.</h3>
+    <h2 class="service-content__title">Where should your search effort actually go?</h2>
     <div class="service-content__text">
       <p>A lot of SEO effort gets distributed across whatever feels most urgent without a coherent view of where the real opportunity lies. When providers focus on tactics, the work can start to rub against the brand and user-led principles that should be driving long-term performance.</p>
-      <p>A strategy engagement gives your team clarity: where you can realistically win, where competitors are beatable, and which areas deserve your attention first.</p>
+      <p>A strategy engagement gives your team clarity: where you can realistically win, where competitors are beatable, and which areas deserve your attention first. If AI search is the main question, the <a href="/consulting/ai-visibility-audit/">AI visibility audit</a> is a smaller first step.</p>
     </div>
     <blockquote class="service-quote">
       <p>Strategy engagements often lead to ongoing retainers but that's entirely optional. The deliverable stands on its own and your team can run with it independently.</p>
@@ -50,7 +51,7 @@ service_description: "A defined engagement that maps your search landscape acros
 
 <div class="container animate">
   <div class="service-content service-content--tinted">
-    <h3 class="service-content__title">A defined process with a clear deliverable.</h3>
+    <h2 class="service-content__title">A defined process with a clear deliverable.</h2>
     <div class="service-grid">
       <div class="service-grid__card">
         <span class="service-grid__number">01</span>
@@ -70,7 +71,7 @@ service_description: "A defined engagement that maps your search landscape acros
       <div class="service-grid__card">
         <span class="service-grid__number">04</span>
         <h4 class="service-grid__card-title">Roadmap and readout</h4>
-        <p class="service-grid__card-desc">A clear, prioritised action plan presented to your team so everyone understands not just what to do, but why.</p>
+        <p class="service-grid__card-desc">A clear, prioritised action plan presented to your team so everyone understands what to do and why.</p>
       </div>
     </div>
   </div>
@@ -78,10 +79,10 @@ service_description: "A defined engagement that maps your search landscape acros
 
 <div class="container animate">
   <div class="service-content">
-    <h3 class="service-content__title">For teams who feel like their search efforts lack direction.</h3>
+    <h2 class="service-content__title">For teams who feel like their search efforts lack direction.</h2>
     <div class="service-audience">
       <div class="service-audience__card">
-        <h4 class="service-audience__card-title">Results flattering or in decline</h4>
+        <h4 class="service-audience__card-title">Results flatlining or in decline</h4>
         <p class="service-audience__card-desc">Growth has stalled or is reversing. A fresh strategic view often reveals what's causing the plateau and where the next opportunity is.</p>
       </div>
       <div class="service-audience__card">
@@ -104,7 +105,7 @@ service_description: "A defined engagement that maps your search landscape acros
   <div class="container">
     <div class="service-proof__inner">
       <div class="service-proof__left">
-        <h3 class="service-proof__title">15+ years of knowing where the opportunity actually is.</h3>
+        <h2 class="service-proof__title">15+ years of knowing where the opportunity actually is.</h2>
         <div class="service-proof__text">
           <p>I've done this across recruitment, real estate, arts media, hospitality, and more. <strong>The landscape analysis doesn't change.</strong> The analytical approach doesn't. I know how to separate genuine opportunity from noise.</p>
         </div>
@@ -126,7 +127,7 @@ service_description: "A defined engagement that maps your search landscape acros
 <div class="container animate">
   <div class="service-cta">
     <div class="service-cta__inner">
-      <h3 class="service-cta__title">Ready to get a clear picture of your search opportunity?</h3>
+      <h2 class="service-cta__title">Ready to get a clear picture of your search opportunity?</h2>
       <div class="service-cta__buttons">
         <a href="/contact/" class="service-hero__btn service-hero__btn--primary">Get in touch</a>
       </div>

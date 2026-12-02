@@ -13,7 +13,6 @@ service_description: "Senior search strategy across SEO, AEO, content and measur
   <div class="service-breadcrumb"><a href="/consulting/">Services</a> / Embedded Search Partner</div>
   <div class="service-hero">
     <div class="service-hero__left">
-      <!-- TODO-ANDREW: confirm adoption of "Fractional Head of SEO" as the lead term before merge. -->
       <h1 class="service-hero__title">Fractional Head of SEO</h1>
       <p class="service-hero__subline">Also known around here as the Embedded Search Partner.</p>
       <p class="service-hero__description">If you've been searching for a fractional head of SEO, this is that - a senior search leader embedded in your team, without the full-time hire. SEO is full of subjectivity, conflicting advice, and misinformation. What most organisations actually need is someone they trust to tell them how it is clearly, honestly and without an agenda. I sit inside your team, own the strategy, help execute it, and adjust how your team thinks about acquisition channels like search along the way.</p>
@@ -21,6 +20,7 @@ service_description: "Senior search strategy across SEO, AEO, content and measur
         <a href="/contact/" class="service-hero__btn service-hero__btn--primary">Get in touch</a>
         <a href="/about/" class="service-hero__btn service-hero__btn--secondary">About Andrew</a>
       </div>
+      {% include service-byline.html %}
     </div>
     <div class="service-hero__right">
       <div class="service-hero__sidebar">
@@ -40,20 +40,20 @@ service_description: "Senior search strategy across SEO, AEO, content and measur
 
 <div class="container animate">
   <div class="service-content">
-    <h3 class="service-content__title">Not audits or recommendations - actual progress</h3>
+    <h2 class="service-content__title">Progress from inside your team</h2>
     <div class="service-content__text">
-      <p>I don't do audits - not in the traditional sense. A long document full of issues rarely moves the needle because it puts the burden of understanding and prioritisation entirely on your team. Instead I work from the inside: getting to know your business, your constraints, and your team's way of working, then driving the right priorities from within.</p>
-      <p>A big part of what I do is help teams adjust how they think about search as an acquisition channel - not through workshops or training decks, but through being part of the work. The strategy, the execution, and the thinking all develop together.</p>
+      <p>A long list of issues rarely gets fixed on its own, because it leaves your team to work out what matters and in what order. As your embedded search lead, I work from the inside: getting to know your business, your constraints and how your team works, then driving the right priorities from within.</p>
+      <p>A big part of what I do is help teams change how they think about search as an acquisition channel. That happens through doing the work together, so the strategy, the execution and the thinking develop side by side.</p>
     </div>
     <blockquote class="service-quote">
-      <p>My average client tenure is seven years. That's not typical for a consultant - but it's what happens when someone is genuinely embedded rather than working at arm's length.</p>
+      <p>My average client tenure is seven years. That's unusual for a consultant, and it comes from being part of the team for the long run.</p>
     </blockquote>
   </div>
 </div>
 
 <div class="container animate">
   <div class="service-content service-content--tinted">
-    <h3 class="service-content__title">Strategy, execution, and the thinking behind both.</h3>
+    <h2 class="service-content__title">Strategy, execution, and the thinking behind both.</h2>
     <div class="service-grid">
       <div class="service-grid__card">
         <span class="service-grid__number">01</span>
@@ -63,7 +63,7 @@ service_description: "Senior search strategy across SEO, AEO, content and measur
       <div class="service-grid__card">
         <span class="service-grid__number">02</span>
         <h4 class="service-grid__card-title">Execution and implementation</h4>
-        <p class="service-grid__card-desc">Working directly with your content, product, and development teams to get the right things done - not just recommended.</p>
+        <p class="service-grid__card-desc">Working directly with your content, product and development teams to get the right things shipped.</p>
       </div>
       <div class="service-grid__card">
         <span class="service-grid__number">03</span>
@@ -81,7 +81,7 @@ service_description: "Senior search strategy across SEO, AEO, content and measur
 
 <div class="container animate">
   <div class="service-content">
-    <h3 class="service-content__title">Best for organisations who want search done properly, long-term.</h3>
+    <h2 class="service-content__title">Best for organisations who want search done properly, long-term.</h2>
     <div class="service-audience">
       <div class="service-audience__card">
         <h4 class="service-audience__card-title">In-house marketing teams</h4>
@@ -93,7 +93,7 @@ service_description: "Senior search strategy across SEO, AEO, content and measur
       </div>
       <div class="service-audience__card">
         <h4 class="service-audience__card-title">Businesses leaving agencies</h4>
-        <p class="service-audience__card-desc">You've outgrown the agency model and want someone genuinely embedded - telling you how it is, not managing from a distance.</p>
+        <p class="service-audience__card-desc">You've outgrown the agency model and want a senior person inside the team who tells you how it is.</p>
       </div>
       <div class="service-audience__card">
         <h4 class="service-audience__card-title">ASX-listed and enterprise</h4>
@@ -107,9 +107,9 @@ service_description: "Senior search strategy across SEO, AEO, content and measur
   <div class="container">
     <div class="service-proof__inner">
       <div class="service-proof__left">
-        <h3 class="service-proof__title">Seven-year average client tenure, most here since 2015</h3>
+        <h2 class="service-proof__title">Seven-year average client tenure, most here since 2015</h2>
         <div class="service-proof__text">
-          <p>The embedded model works because the relationship compounds. The longer I'm inside an organisation, the more effective the work becomes. <strong>SEEK and others have stayed for the long term</strong> - not because they're locked in, but because the results keep coming.</p>
+          <p>The embedded model works because the relationship compounds. The longer I'm inside an organisation, the more effective the work becomes. <strong>SEEK and others have stayed for the long term</strong> because the results keep coming.</p>
         </div>
       </div>
       <div class="service-proof__right">
@@ -130,7 +130,7 @@ service_description: "Senior search strategy across SEO, AEO, content and measur
 <div class="container animate">
   <div class="service-cta">
     <div class="service-cta__inner">
-      <h3 class="service-cta__title">Want to talk about embedding me in your team?</h3>
+      <h2 class="service-cta__title">Want to talk about embedding me in your team?</h2>
       <div class="service-cta__buttons">
         <a href="/contact/" class="service-hero__btn service-hero__btn--primary">Get in touch</a>
       </div>

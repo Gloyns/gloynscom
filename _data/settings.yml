@@ -117,7 +117,7 @@ service__items:
 
   - badge: "Project"
     badge_style: "project"
-    title: "Search Strategy"
+    title: "SEO Strategy"
     url: "/consulting/seo-strategy/"
     description: "A defined engagement mapping your landscape and handing you a prioritised roadmap across both traditional and AI search."
 

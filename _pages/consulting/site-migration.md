@@ -19,6 +19,7 @@ service_description: "SEO support for site migrations - content audit, URL mappi
         <a href="/contact/" class="service-hero__btn service-hero__btn--primary">Get in touch</a>
         <a href="/about/" class="service-hero__btn service-hero__btn--secondary">About Andrew</a>
       </div>
+      {% include service-byline.html %}
     </div>
     <div class="service-hero__right">
       <div class="service-hero__sidebar">
@@ -39,20 +40,21 @@ service_description: "SEO support for site migrations - content audit, URL mappi
 
 <div class="container animate">
   <div class="service-content">
-    <h3 class="service-content__title">Most migrations lose traffic. They don't have to.</h3>
+    <h2 class="service-content__title">Why migrations lose traffic, and how to avoid it.</h2>
     <div class="service-content__text">
       <p>The risks are well understood but routinely underestimated until it's too late. Broken redirects, lost canonical signals, crawl issues, content gaps - any one of these can cause significant traffic loss. And there's rarely just a single cause. Most migration issues come from a combination of several problems compounding.</p>
       <p>A migration is also an opportunity to take stock of what a site actually needs. Sometimes that means pruning old or low-quality content, improving the overall health of the site, and resetting expectations for what traffic should look like post-launch. A healthier, more relevant site performs better over time. Part of what I do is help set realistic expectations for the new traffic baseline and explain why these activities serve the long-term health of the site and brand.</p>
+      <p>Already migrated and lost traffic? That's <a href="/consulting/traffic-recovery/">traffic recovery</a>.</p>
     </div>
     <blockquote class="service-quote">
-      <p>I've worked on migrations for Bupa, Nine Digital, SEEK, and many others. The ones that go well are the ones where SEO is in the room from the start rather than brought in to fix problems after launch.</p>
+      <p>I've worked on migrations for Bupa, Nine Digital, SEEK, and many others. The ones that go well have SEO in the room from the start.</p>
     </blockquote>
   </div>
 </div>
 
 <div class="container animate">
   <div class="service-content service-content--tinted">
-    <h3 class="service-content__title">In the room from brief to beyond launch.</h3>
+    <h2 class="service-content__title">In the room from brief to beyond launch.</h2>
     <div class="service-grid">
       <div class="service-grid__card">
         <span class="service-grid__number">01</span>
@@ -80,7 +82,7 @@ service_description: "SEO support for site migrations - content audit, URL mappi
 
 <div class="container animate">
   <div class="service-content">
-    <h3 class="service-content__title">If a site change is coming, this conversation should happen now.</h3>
+    <h2 class="service-content__title">If a site change is coming, this conversation should happen now.</h2>
     <div class="service-audience">
       <div class="service-audience__card">
         <h4 class="service-audience__card-title">Platform or CMS migrations</h4>
@@ -106,7 +108,7 @@ service_description: "SEO support for site migrations - content audit, URL mappi
   <div class="container">
     <div class="service-proof__inner">
       <div class="service-proof__left">
-        <h3 class="service-proof__title">Hundreds of migrations, 15+ years of knowing where it goes wrong</h3>
+        <h2 class="service-proof__title">Hundreds of migrations, 15+ years of knowing where it goes wrong</h2>
         <div class="service-proof__text">
           <p>I've seen every failure mode a migration can produce. I know what to check and when - <strong>fewer surprises after launch</strong> and faster resolution when they do occur.</p>
         </div>
@@ -132,7 +134,7 @@ service_description: "SEO support for site migrations - content audit, URL mappi
 <div class="container animate">
   <div class="service-cta">
     <div class="service-cta__inner">
-      <h3 class="service-cta__title">Got a migration coming up? Let's talk early.</h3>
+      <h2 class="service-cta__title">Got a migration coming up? Let's talk early.</h2>
       <div class="service-cta__buttons">
         <a href="/contact/" class="service-hero__btn service-hero__btn--primary">Get in touch</a>
       </div>

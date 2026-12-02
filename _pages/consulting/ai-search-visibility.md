@@ -25,7 +25,7 @@ faqs:
   - q: "Is GEO or AEO different from SEO?"
     a: "It depends how you do SEO. If yours is user-first, built around your customers, your brand and your product, it's roughly 90% the same work. If it's been built on volume and shortcuts, there's more to change. What's new for everyone is how much the story told about your brand matters, and how you measure it."
   - q: "How do you measure AI search visibility?"
-    a: "Being named isn't being recommended, so I track how often AI recommends you against the competitors you actually lose business to. I set it up like a brand survey, with prompts for each persona, use case and market, and track the sources AI draws on. That gives you a baseline and a clear view of whether the work is moving things."
+    a: "I track how often AI recommends you against the competitors you actually lose business to. I set it up like a brand survey, with prompts for each persona, use case and market, and track the sources AI draws on. That gives you a baseline and a clear view of whether the work is moving things."
   - q: "How do I report AI search impact to the board?"
     a: "AI rarely sends a click, so last-click attribution undersells it. I report recommendation rate and share against competitors, then look at how that moves with brand search, direct traffic and paid search. It's closer to how you'd report brand health than a performance channel, and it's a story leadership can follow."
   - q: "Our agency is pitching GEO. How do we know if it's worth it?"
@@ -65,7 +65,7 @@ faqs:
 <section class="sl-logos" aria-label="Clients">
   <div class="container">
     <div class="sl-logos__inner">
-      <p class="sl-logos__label">Trusted by the best</p>
+      <p class="sl-logos__label">Trusted by</p>
       <ul class="sl-logos__list">
         {% for logo in page.client_logos %}<li><img class="sl-logos__image" src="{{ logo.image }}" alt="{{ logo.name }}" width="112" height="56" loading="lazy"></li>{% endfor %}
       </ul>
@@ -116,7 +116,7 @@ faqs:
     <h2 class="sl-title sl-title--sub">How I look at AI search</h2>
     <div class="sl-cols sl-cols--stances">
       <div>
-        <h3>Being named isn't being recommended</h3>
+        <h3>Count recommendations, then mentions</h3>
         <p class="sl-muted">Visibility is a headline number. What matters is how often AI recommends you over the competitors you actually lose business to.</p>
       </div>
       <div>
@@ -124,8 +124,8 @@ faqs:
         <p class="sl-muted">I track AI the way you'd run brand research: by persona, use case and market, with the questions your real customers ask.</p>
       </div>
       <div>
-        <h3>Measure influence, not clicks</h3>
-        <p class="sl-muted">AI rarely sends a click. So I measure its influence against brand search, direct and paid, rather than chasing attribution that isn't there.</p>
+        <h3>Measure influence on brand, direct and paid search</h3>
+        <p class="sl-muted">AI rarely sends a click, so I look at how it moves brand search, direct traffic and paid search.</p>
       </div>
     </div>
   </div>
@@ -134,7 +134,7 @@ faqs:
 <section class="sl-section sl-dark">
   <div class="container">
     <div class="sl-dark__head">
-      <h2 class="sl-title">Off-the-shelf AI trackers are built for everyone. Mine is built around your business.</h2>
+      <h2 class="sl-title">An AI tracker built around your market.</h2>
       <p class="sl-dark__intro">Tools like Profound and Peec cater for the masses, so how much of what they recommend you can actually implement is limited. I built my own AI visibility platform, and my clients get exclusive use of it. We're not limited on prompts, so we can track a much wider spread of questions and move faster.</p>
     </div>
     <ul class="sl-platform">

@@ -19,14 +19,15 @@ service_description: "A senior search partner for creative agencies - SEO, AI se
         <a href="/contact/" class="service-hero__btn service-hero__btn--primary">Get in touch</a>
         <a href="/about/" class="service-hero__btn service-hero__btn--secondary">About Andrew</a>
       </div>
+      {% include service-byline.html %}
     </div>
     <div class="service-hero__right">
       <div class="service-hero__sidebar">
         <span class="service-hero__sidebar-title">How it works</span>
         <ul class="service-hero__sidebar-list">
-          <li>Transparent partnership, agreed upfront</li>
-          <li>Client-facing. I run the project.</li>
-          <li>Revenue shared, agreed upfront</li>
+          <li>White label or named, whichever suits</li>
+          <li>I run the project</li>
+          <li>Revenue share agreed upfront</li>
           <li>Project or ongoing basis</li>
           <li>SEO, AI search, strategy, migration</li>
           <li>Available for pitches and proposals</li>
@@ -38,10 +39,10 @@ service_description: "A senior search partner for creative agencies - SEO, AI se
 
 <div class="container animate">
   <div class="service-content">
-    <h3 class="service-content__title">Senior search expertise your agency can rely on.</h3>
+    <h2 class="service-content__title">Senior search expertise your agency can rely on.</h2>
     <div class="service-content__text">
-      <p>Agencies bring me in when the brief requires genuine depth. A complex site migration, an AI search visibility strategy, a client asking hard questions about where their traffic is going. I run the project, present to the client directly, and deliver work that reflects well on your agency.</p>
-      <p>The commercial arrangement is simple and agreed upfront. I work as a named specialist your agency brings in. Straightforward and transparent.</p>
+      <p>Agencies bring me in when the brief needs real depth. A complex site migration, an AI search visibility strategy, a client asking hard questions about where their traffic is going. I run the project, present to the client directly, and deliver work that reflects well on your agency.</p>
+      <p>The commercial arrangement is agreed upfront. I can work under your agency's name or as a named specialist you bring in, whichever suits the client.</p>
     </div>
     <blockquote class="service-quote">
       <p>The person you brief is the person doing the work. Clients notice that.</p>
@@ -51,12 +52,12 @@ service_description: "A senior search partner for creative agencies - SEO, AI se
 
 <div class="container animate">
   <div class="service-content service-content--tinted">
-    <h3 class="service-content__title">Across the full range of search challenges.</h3>
+    <h2 class="service-content__title">Across the full range of search challenges.</h2>
     <div class="service-grid">
       <div class="service-grid__card">
         <span class="service-grid__number">01</span>
         <h4 class="service-grid__card-title">SEO and AI search strategy</h4>
-        <p class="service-grid__card-desc">Strategy, roadmaps, and recommendations your agency delivers to clients with a genuine senior expert behind them.</p>
+        <p class="service-grid__card-desc">Strategy, roadmaps, and recommendations your agency delivers to clients with a senior expert behind them.</p>
       </div>
       <div class="service-grid__card">
         <span class="service-grid__number">02</span>
@@ -66,12 +67,12 @@ service_description: "A senior search partner for creative agencies - SEO, AI se
       <div class="service-grid__card">
         <span class="service-grid__number">03</span>
         <h4 class="service-grid__card-title">Client-facing project lead</h4>
-        <p class="service-grid__card-desc">I take the brief, run the project, and present to the client directly as a named specialist brought in by your agency.</p>
+        <p class="service-grid__card-desc">I take the brief, run the project and present to the client, under your agency's banner or as a named specialist.</p>
       </div>
       <div class="service-grid__card">
         <span class="service-grid__number">04</span>
         <h4 class="service-grid__card-title">Pitches and new business</h4>
-        <p class="service-grid__card-desc">Available to support pitches where search is a key component and the client expects genuine expertise in the room.</p>
+        <p class="service-grid__card-desc">Available to support pitches where search is a key component and the client expects real expertise in the room.</p>
       </div>
     </div>
   </div>
@@ -79,7 +80,7 @@ service_description: "A senior search partner for creative agencies - SEO, AI se
 
 <div class="container animate">
   <div class="service-content">
-    <h3 class="service-content__title">Primarily for creative agencies, but not exclusively.</h3>
+    <h2 class="service-content__title">Mostly creative agencies, and a few others.</h2>
     <div class="service-audience">
       <div class="service-audience__card">
         <h4 class="service-audience__card-title">Creative and brand agencies</h4>
@@ -105,9 +106,9 @@ service_description: "A senior search partner for creative agencies - SEO, AI se
   <div class="container">
     <div class="service-proof__inner">
       <div class="service-proof__left">
-        <h3 class="service-proof__title">15+ years working alongside agencies and in-house teams.</h3>
+        <h2 class="service-proof__title">15+ years working alongside agencies and in-house teams.</h2>
         <div class="service-proof__text">
-          <p>I've worked alongside creative, digital, PR, and consulting agencies for 15+ years. I understand how agency relationships work and what it takes to show up in a way that adds genuine value to the client and to the agency.</p>
+          <p>I've worked alongside creative, digital, PR, and consulting agencies for 15+ years. I understand how agency relationships work and what it takes to show up in a way that adds value for the client and the agency.</p>
         </div>
       </div>
       <div class="service-proof__right">
@@ -131,7 +132,7 @@ service_description: "A senior search partner for creative agencies - SEO, AI se
 <div class="container animate">
   <div class="service-cta">
     <div class="service-cta__inner">
-      <h3 class="service-cta__title">Want to talk about working together?</h3>
+      <h2 class="service-cta__title">Want to talk about working together?</h2>
       <div class="service-cta__buttons">
         <a href="/contact/" class="service-hero__btn service-hero__btn--primary">Get in touch</a>
       </div>

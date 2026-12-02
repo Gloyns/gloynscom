@@ -579,3 +579,28 @@
   line-height: 1.7;
   color: var(--text-alt-color);
 }
+
+/* Small headshot under the hero buttons */
+.service-byline {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+
+  &__face {
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  &__text {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--text-alt-color);
+
+    a { color: var(--heading-font-color); font-weight: 500; text-decoration: none; }
+  }
+}
