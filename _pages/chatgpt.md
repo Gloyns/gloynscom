@@ -2,7 +2,7 @@
 layout: landing
 title: Is ChatGPT recommending your brand?
 seo_title: "Is ChatGPT recommending your brand? Book a free AI search chat - Andrew Gloyns"
-description: "Book a free chat with Andrew Gloyns, an independent AI search consultant. Find out where your brand stands in ChatGPT, Gemini, Perplexity and Google's AI Overviews."
+description: "Book a free chat with Andrew Gloyns, an independent AI search consultant. Find out where your brand stands in ChatGPT and Google's AI Overviews and AI Mode."
 permalink: /chatgpt/
 noindex: true
 sitemap: false
@@ -16,7 +16,7 @@ image: '/images/andrew-gloyns.webp'
       <div class="col col-6 col-d-12">
         <div class="hero__left">
           <h1 class="hero__title">Is ChatGPT recommending your brand?</h1>
-          <p class="hero__description">I'm Andrew Gloyns, an independent AI search consultant. I help brands get found in Google and cited in ChatGPT, Gemini, Perplexity and Google's AI Overviews. 15+ years, working directly with every client.</p>
+          <p class="hero__description">I'm Andrew Gloyns, an independent AI search consultant. I help brands get found in Google and cited in ChatGPT and Google's AI Overviews and AI Mode. 15+ years, working directly with every client.</p>
         </div>
       </div>
 
@@ -89,7 +89,7 @@ image: '/images/andrew-gloyns.webp'
       <div class="service-grid__card">
         <span class="service-grid__number">01</span>
         <h3 class="service-grid__card-title">See where you stand</h3>
-        <p class="service-grid__card-desc">Where your brand appears across ChatGPT, Gemini, Perplexity and Google's AI experiences, what's being said about it, and which competitors are being cited instead.</p>
+        <p class="service-grid__card-desc">Where your brand appears across ChatGPT and Google's AI Overviews and AI Mode, what's being said about it, and which competitors are being cited instead.</p>
       </div>
       <div class="service-grid__card">
         <span class="service-grid__number">02</span>
@@ -144,7 +144,7 @@ image: '/images/andrew-gloyns.webp'
       </details>
       <details class="service-faq__item">
         <summary class="service-faq__question">How do I know if ChatGPT is recommending us?</summary>
-        <p class="service-faq__answer">I track how often a brand is mentioned, cited and recommended across the major AI platforms for the prompts that matter to its category, alongside sentiment and the sources AI systems are drawing from. That gives us a baseline, and a way to see whether the work is moving the numbers.</p>
+        <p class="service-faq__answer">I track how often a brand is mentioned, cited and recommended in ChatGPT and Google's AI Overviews and AI Mode for the prompts that matter to its category, alongside sentiment and the sources AI systems are drawing from. That gives us a baseline, and a way to see whether the work is moving the numbers.</p>
       </details>
       <details class="service-faq__item">
         <summary class="service-faq__question">How is an engagement structured?</summary>

@@ -126,7 +126,7 @@ permalink: /about/
           <span class="about-timeline__entry-date">Today</span>
           <h3 class="about-timeline__entry-title">Where I am now</h3>
           <p>The search landscape has changed significantly since 2015 however I'd argue the fundamentals (well, my fundamentals) haven't moved at all. Understanding what people actually need and making it easy for search engines and AI systems to surface you to them has always worked.</p>
-          <p>Alongside traditional SEO, I run AI search visibility programmes for brands including Bupa and Movember - measuring and improving how they're represented across ChatGPT, Gemini, Perplexity and Google's AI experiences.</p>
+          <p>Alongside traditional SEO, I run AI search visibility programmes for brands including Bupa and Movember - measuring and improving how they're represented across ChatGPT and Google's AI Overviews and AI Mode.</p>
           <p>Alongside my client work, I'm a judge at the Global Search Awards and the APAC Search Awards where I judge agency submissions of their best work. It is unpaid and I do it to try to give back to the industry and to provide feedback where I feel it can be helpful for an individual or agency's development.</p>
         </div>
       </div>

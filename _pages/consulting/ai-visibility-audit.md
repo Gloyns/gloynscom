@@ -36,7 +36,7 @@ faqs:
   - q: "Can you change what ChatGPT says about us?"
     a: "Not directly, and anyone who says they can is overselling. AI answers are built from the sources the platforms read and trust. The audit shows which sources shape what's said about you, and the fixes target those: your own pages, reviews, directories, comparison articles and press."
   - q: "How much does it cost and how long does it take?"
-    a: "Typically $1,500 to $3,000. Both the price and the time depend on scope: how many products, services and customer personas we're covering, which usually means 100 to 1,000 prompts. I'll quote once we've agreed the scope, so you know the cost before we start. Most audits take about a week."
+    a: "Typically AU$1,500 to AU$3,000 + GST. Both the price and the time depend on scope: how many products, services and customer personas we're covering, which usually means 100 to 1,000 prompts. I'll quote once we've agreed the scope, so you know the cost before we start. Most audits take about a week."
   - q: "What happens after the audit?"
     a: "You get a plan your team can run with. If you'd like help running it, that's my <a href=\"/consulting/ai-search-visibility/\">AI search visibility</a> work."
 ---
@@ -212,7 +212,7 @@ faqs:
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#006d77" stroke-width="2.5" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>The sources behind the answers</li>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#006d77" stroke-width="2.5" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>A prioritised plan for your content, PR and web teams</li>
         </ul>
-        <p class="sl-deliverables__price">Typically $1,500 to $3,000, depending on how many products, services and personas we cover. I'll quote once we've agreed the scope, so you know the cost before we start.</p>
+        <p class="sl-deliverables__price">Typically AU$1,500 to AU$3,000 + GST, depending on how many products, services and personas we cover. I'll quote once we've agreed the scope, so you know the cost before we start.</p>
       </div>
     </div>
   </div>

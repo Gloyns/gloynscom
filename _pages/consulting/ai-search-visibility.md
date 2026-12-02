@@ -2,7 +2,7 @@
 layout: default
 title: AI Search Visibility
 seo_title: "AI Search Visibility Consultant (AEO/GEO) - Andrew Gloyns, Melbourne"
-description: "Independent AI search consultant helping brands get cited and recommended in ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews. AEO/GEO strategy, measurement and narrative analysis. Melbourne, Australia."
+description: "Independent AI search consultant helping brands get cited and recommended in ChatGPT and Google's AI Overviews and AI Mode. AEO/GEO strategy, measurement and narrative analysis. Melbourne, Australia."
 permalink: /consulting/ai-search-visibility/
 service_name: "AI Search Visibility Consulting"
 service_type: "AI Search Consulting (AEO/GEO)"
@@ -19,7 +19,7 @@ service_description: "Answer engine optimisation (AEO) and generative engine opt
       "name": "What does an AI search consultant do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "An AI search consultant helps your brand appear - and appear accurately - in AI-generated answers across platforms like ChatGPT, Gemini, Perplexity and Google's AI Overviews. In practice that means auditing where you currently show up, analysing why competitors are being cited instead of you, fixing the content and brand-authority gaps, and setting up measurement so you can see what's shifting."
+        "text": "An AI search consultant helps your brand appear - and appear accurately - in AI-generated answers in ChatGPT and Google's AI Overviews and AI Mode. In practice that means auditing where you currently show up, analysing why competitors are being cited instead of you, fixing the content and brand-authority gaps, and setting up measurement so you can see what's shifting."
       }
     },
     {
@@ -35,7 +35,7 @@ service_description: "Answer engine optimisation (AEO) and generative engine opt
       "name": "How do you measure AI search visibility?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "I track how often a brand is mentioned, cited and recommended across the major AI platforms for the prompts that matter to its category - alongside sentiment and the sources AI systems are drawing from. That gives us a baseline, and a way to see whether the work is moving the numbers."
+        "text": "I track how often a brand is mentioned, cited and recommended in ChatGPT and Google's AI Overviews and AI Mode for the prompts that matter to its category - alongside sentiment and the sources AI systems are drawing from. That gives us a baseline, and a way to see whether the work is moving the numbers."
       }
     },
     {
@@ -76,10 +76,7 @@ service_description: "Answer engine optimisation (AEO) and generative engine opt
         <ul class="service-hero__sidebar-list">
           <li>Google AI Overviews</li>
           <li>Google AI Mode</li>
-          <li>ChatGPT / SearchGPT</li>
-          <li>Gemini</li>
-          <li>Claude</li>
-          <li>Perplexity</li>
+          <li>ChatGPT</li>
         </ul>
       </div>
     </div>
@@ -121,7 +118,7 @@ service_description: "Answer engine optimisation (AEO) and generative engine opt
       <div class="service-grid__card">
         <span class="service-grid__number">04</span>
         <h4 class="service-grid__card-title">Ongoing measurement</h4>
-        <p class="service-grid__card-desc">Setting up the right tracking so we can see what's shifting across AI platforms and iterate based on what we find.</p>
+        <p class="service-grid__card-desc">Setting up the right tracking so we can see what's shifting in ChatGPT and Google's AI answers and iterate based on what we find.</p>
       </div>
     </div>
   </div>
@@ -184,7 +181,7 @@ service_description: "Answer engine optimisation (AEO) and generative engine opt
     <div class="service-faq">
       <details class="service-faq__item">
         <summary class="service-faq__question">What does an AI search consultant do?</summary>
-        <p class="service-faq__answer">An AI search consultant helps your brand appear - and appear accurately - in AI-generated answers across platforms like ChatGPT, Gemini, Perplexity and Google's AI Overviews. In practice that means auditing where you currently show up, analysing why competitors are being cited instead of you, fixing the content and brand-authority gaps, and setting up measurement so you can see what's shifting.</p>
+        <p class="service-faq__answer">An AI search consultant helps your brand appear - and appear accurately - in AI-generated answers in ChatGPT and Google's AI Overviews and AI Mode. In practice that means auditing where you currently show up, analysing why competitors are being cited instead of you, fixing the content and brand-authority gaps, and setting up measurement so you can see what's shifting.</p>
       </details>
       <details class="service-faq__item">
         <summary class="service-faq__question">Is this the same as GEO or AEO?</summary>
@@ -192,7 +189,7 @@ service_description: "Answer engine optimisation (AEO) and generative engine opt
       </details>
       <details class="service-faq__item">
         <summary class="service-faq__question">How do you measure AI search visibility?</summary>
-        <p class="service-faq__answer">I track how often a brand is mentioned, cited and recommended across the major AI platforms for the prompts that matter to its category - alongside sentiment and the sources AI systems are drawing from. That gives us a baseline, and a way to see whether the work is moving the numbers.</p>
+        <p class="service-faq__answer">I track how often a brand is mentioned, cited and recommended in ChatGPT and Google's AI Overviews and AI Mode for the prompts that matter to its category - alongside sentiment and the sources AI systems are drawing from. That gives us a baseline, and a way to see whether the work is moving the numbers.</p>
       </details>
       <details class="service-faq__item">
         <summary class="service-faq__question">How is an engagement structured?</summary>
