@@ -67,7 +67,7 @@ faqs:
         <p class="sl-hero__bio">I'm Andrew Gloyns, an independent SEO and AI search consultant with 15+ years' experience. I've managed hundreds of site migrations and been brought in as the independent to investigate traffic drops. If it's happened to your site, chances are I've seen it before. I'll work with your team to get the fixes in place and give you a clear roadmap to recovery.</p>
       </div>
       <div class="sl-hero__media">
-        <img class="sl-hero__photo" src="/images/andrew-gloyns.webp" alt="Andrew Gloyns, SEO traffic recovery consultant, in the Macedon Ranges" width="669" height="792" fetchpriority="high">
+        <img class="sl-hero__photo" src="/images/andrew-gloyns.webp" alt="Andrew Gloyns, SEO traffic recovery consultant" width="669" height="792" fetchpriority="high">
         <div class="sl-hero__chart" aria-hidden="true">
           <div class="sl-hero__chart-head"><strong>Organic clicks</strong><span>Last 12 months</span></div>
           <svg viewBox="0 0 300 110" width="100%">
@@ -214,10 +214,6 @@ faqs:
     <ul class="sl-timeline">
       {% for u in page.updates %}<li{% if u.recent %} class="is-recent"{% endif %}><p class="sl-timeline__year">{{ u.year }}</p><p class="sl-timeline__name">{{ u.name }}</p></li>{% endfor %}
     </ul>
-    <div class="sl-stats">
-      <div class="sl-stat"><p class="sl-stat__num">0%</p><p class="sl-stat__label">traffic lost through <a href="/work/artshub" style="color: inherit">ArtsHub's</a> CMS migration</p></div>
-      <div class="sl-stat"><p class="sl-stat__num">8x</p><p class="sl-stat__label">organic traffic growth at ArtsHub</p></div>
-    </div>
   </div>
 </section>
 
@@ -240,7 +236,7 @@ faqs:
     <div class="sl-closing__inner">
       <div class="sl-closing__text">
         <h2>Watching a graph go the wrong way? Let's talk.</h2>
-        <p>It's just me, working from a small property in the Macedon Ranges. No account managers and no juniors. The person you speak to is the person doing the analysis.</p>
+        <p>You work with me, nobody else.</p>
       </div>
       <a href="/contact/" class="sl-btn sl-btn--light">Talk to me about your drop</a>
     </div>
