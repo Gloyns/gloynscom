@@ -23,7 +23,7 @@ faqs:
   - q: "What does an AI search consultant do?"
     a: "I work out how ChatGPT and Google's AI Mode and AI Overviews talk about your brand: how often they recommend you, who they recommend instead, what they say about you and where that comes from. Then I give your team and agency a prioritised plan to change it, and a way to measure whether it's working."
   - q: "Is GEO or AEO different from SEO?"
-    a: "Mostly, no. GEO and AEO are the industry's labels for the same work, and it's roughly 90% the user-first SEO I've always practised. The brands AI recommends tend to be the ones that built real authority over time. What's new is how much the story told about your brand across the web matters, and how you measure it."
+    a: "It depends how you do SEO. If yours is user-first, built around your customers, your brand and your product, it's roughly 90% the same work. If it's been built on volume and shortcuts, there's more to change. What's new for everyone is how much the story told about your brand matters, and how you measure it."
   - q: "How do you measure AI search visibility?"
     a: "Being named isn't being recommended, so I track how often AI recommends you against the competitors you actually lose business to. I set it up like a brand survey, with prompts for each persona, use case and market, and track the sources AI draws on. That gives you a baseline and a clear view of whether the work is moving things."
   - q: "How do I report AI search impact to the board?"
@@ -99,9 +99,10 @@ faqs:
   <div class="container">
     <div class="sl-split">
       <div class="sl-split__text">
-        <h2 class="sl-title">Is it just good SEO? Mostly, yes.</h2>
-        <p class="sl-body">The brands AI recommends are mostly the ones that built real authority over time. That's good news: you don't need to rip everything up and start again.</p>
-        <p class="sl-body">What's new is how much the story told about your brand across the web matters, and that you need a different way to measure it. I've been working this way longer than the label has existed.</p>
+        <h2 class="sl-title">Is it just good SEO? It depends how you've done your SEO.</h2>
+        <p class="sl-body">If your SEO has been built around your customers, your brand and your product, you're most of the way there. The brands AI recommends tend to be the ones that built real authority over time.</p>
+        <p class="sl-body">If it's been built on volume content, keyword tricks and bought links, there's more work to do. Those tactics can still move a ranking. They rarely get a brand recommended.</p>
+        <p class="sl-body">Either way, the story told about your brand across the web matters more than it used to, and you'll need a different way to measure it. I've been working this way longer than the label has existed.</p>
       </div>
       <div class="sl-questions">
         <p class="sl-questions__intro">Every engagement answers four questions</p>
