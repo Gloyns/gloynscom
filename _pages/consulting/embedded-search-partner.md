@@ -27,7 +27,7 @@ service_description: "Senior search strategy across SEO, AEO, content and measur
         <span class="service-hero__sidebar-title">How it works</span>
         <ul class="service-hero__sidebar-list">
           <li>Onsite or fully remote</li>
-          <li>Monthly retainer engagement</li>
+          <li>Monthly retainer, from AU$8,000 + GST</li>
           <li>Direct access - no account manager</li>
           <li>Strategy, execution and team upskilling</li>
           <li>SEO, AEO and AI search included</li>

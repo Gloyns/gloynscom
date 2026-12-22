@@ -106,15 +106,15 @@ service_description: "A senior search partner for creative agencies - SEO, AI se
   <div class="container">
     <div class="service-proof__inner">
       <div class="service-proof__left">
-        <h2 class="service-proof__title">15+ years working alongside agencies and in-house teams.</h2>
+        <h2 class="service-proof__title">17 years working alongside agencies and in-house teams.</h2>
         <div class="service-proof__text">
-          <p>I've worked alongside creative, digital, PR, and consulting agencies for 15+ years. I understand how agency relationships work and what it takes to show up in a way that adds value for the client and the agency.</p>
+          <p>I've worked alongside creative, digital, PR, and consulting agencies for 17 years. I understand how agency relationships work and what it takes to show up in a way that adds value for the client and the agency.</p>
         </div>
       </div>
       <div class="service-proof__right">
         <div class="service-proof__card">
           <span class="service-proof__card-label">Track record</span>
-          <p class="service-proof__card-text">15+ years working alongside agencies and in-house teams across Melbourne and Sydney</p>
+          <p class="service-proof__card-text">17 years working alongside agencies and in-house teams across Melbourne and Sydney</p>
         </div>
         <div class="service-proof__card">
           <span class="service-proof__card-label">Available for</span>

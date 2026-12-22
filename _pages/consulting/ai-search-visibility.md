@@ -1,13 +1,15 @@
 ---
 layout: default
-title: AI Search Visibility
-seo_title: "AI Search Visibility Consultant (AEO/GEO) | Andrew Gloyns"
-description: "Is AI recommending your competitors instead of you? I find out what ChatGPT and Google's AI Mode say about your brand, and what to do about it."
+title: AI Search Roadmap
+seo_title: "AI Search Consultant: AI Search Roadmap (AEO/GEO) | Andrew Gloyns"
+description: "Is AI recommending your competitors instead of you? The AI Search Roadmap shows where you stand in ChatGPT and Google's AI, why, and a plan for the year. From $10,000 + GST."
 image: /images/andrew-gloyns.jpg
 permalink: /consulting/ai-search-visibility/
-service_name: "AI Search Visibility Consulting"
+redirect_from:
+  - /consulting/ai-visibility-audit/
+service_name: "AI Search Roadmap"
 service_type: "AI Search Consulting (AEO/GEO)"
-service_description: "Independent AI search consulting for marketing leaders: how often AI platforms recommend your brand against competitors, the story they tell about you, how to measure and report it, and a prioritised plan for your team and agency."
+service_description: "An in-depth roadmap for marketing leaders: where your brand stands in ChatGPT and Google's AI Overviews and AI Mode, why competitors are recommended instead, and a plan for the year prioritised by impact and effort. About two weeks, from AU$10,000 + GST."
 client_logos:
   - name: SEEK
     image: /images/seek-logo-f.webp
@@ -30,8 +32,10 @@ faqs:
     a: "AI rarely sends a click, so last-click attribution undersells it. I report recommendation rate and share against competitors, then look at how that moves with brand search, direct traffic and paid search. It's closer to how you'd report brand health than a performance channel, and it's a story leadership can follow."
   - q: "Our agency is pitching GEO. How do we know if it's worth it?"
     a: "Ask what they'll measure, against which competitors, and how it connects to the SEO work you already pay for. If the answer is a new set of tactics bolted on to the side, be cautious. I'm often brought in as an independent second opinion on exactly this, and I'm happy to work with your agency on the plan."
+  - q: "Do you do AI visibility audits?"
+    a: "Not on their own. An audit gives you a list of problems. The AI Search Roadmap includes that audit, but it also looks at your business, your market and your competitors, and gives you a plan of action for the year, prioritised by impact and effort."
   - q: "How does an engagement work?"
-    a: "Most clients start with an <a href=\"/consulting/ai-visibility-audit/\">AI visibility audit</a>, which sets the baseline and gives you a prioritised roadmap. From there I either run the program alongside your team, or your team and agency deliver it with regular check-ins and ongoing tracking on my platform. Every brand and market is different, so I quote once I understand yours."
+    a: "It starts with the AI Search Roadmap, which takes about two weeks and starts from AU$10,000 + GST. After that, your team can run the plan, or I oversee it with you through the year. I work like an architect rather than a builder: I set the plan and guide the work, and your team or agency makes the changes. Retainers start from AU$8,000 a month + GST, depending on scope."
 ---
 
 <div class="sl">
@@ -47,7 +51,7 @@ faqs:
           <a href="/contact/" class="sl-btn sl-btn--primary">Talk to me about AI search</a>
           <a href="#how-it-works" class="sl-btn sl-btn--outline">How I work</a>
         </div>
-        <div class="sl-hero__bio sl-hero__bio--face"><img class="sl-hero__face" src="/images/andrew-gloyns-face.webp" alt="Andrew Gloyns" width="64" height="64"><p>I'm Andrew Gloyns, an independent SEO and AI search consultant with 15+ years' experience. I'm currently working with leading Australian brands to understand how AI talks about them, using my own AI visibility platform built around each brand's market.</p></div>
+        <div class="sl-hero__bio sl-hero__bio--face"><img class="sl-hero__face" src="/images/andrew-gloyns-face.webp" alt="Andrew Gloyns" width="64" height="64"><p>I'm Andrew Gloyns, an independent SEO and AI search consultant with 17 years' experience. I'm currently working with leading Australian brands to understand how AI talks about them, using my own AI visibility platform built around each brand's market.</p></div>
       </div>
       <div class="sl-hero__media sl-hero__media--visual">
         <div class="sl-hero__chart sl-rank" aria-hidden="true">
@@ -148,14 +152,14 @@ faqs:
 
 <section class="sl-section" id="how-it-works">
   <div class="container">
-    <p class="sl-eyebrow">How an engagement works</p>
-    <h2 class="sl-title">Start with a baseline, then a plan your team and agency can deliver.</h2>
+    <p class="sl-eyebrow">The AI Search Roadmap</p>
+    <h2 class="sl-title">A roadmap, not just an audit. Where you stand, why, and what to do this year.</h2>
     <div class="sl-how">
       <ol class="sl-steps">
-        <li class="sl-step"><span class="sl-step__num">1</span><div><h3>A first conversation</h3><p class="sl-muted">Your market, your competitors and what leadership is asking for. I'll tell you what an audit would cover and what it would cost.</p></div></li>
-        <li class="sl-step"><span class="sl-step__num">2</span><div><h3>AI visibility and narrative audit</h3><p class="sl-muted">Where you appear, how you're described, who's recommended instead, and where that story comes from. <a href="/consulting/ai-visibility-audit/">More on the audit</a></p></div></li>
-        <li class="sl-step"><span class="sl-step__num">3</span><div><h3>A roadmap</h3><p class="sl-muted">What to fix, what to create and what to stop doing, ordered by impact and mapped to your team and agency.</p></div></li>
-        <li class="sl-step"><span class="sl-step__num">4</span><div><h3>Ongoing tracking</h3><p class="sl-muted">Tracked on my platform and reported in a way you can take to the board.</p></div></li>
+        <li class="sl-step"><span class="sl-step__num">1</span><div><h3>Understand the business</h3><p class="sl-muted">Interviews with your team about your customers, products, market and what leadership is asking for.</p></div></li>
+        <li class="sl-step"><span class="sl-step__num">2</span><div><h3>Where you stand, and why</h3><p class="sl-muted">Where you appear, how you're described, who's recommended instead and why, and where that story comes from.</p></div></li>
+        <li class="sl-step"><span class="sl-step__num">3</span><div><h3>A plan for the year</h3><p class="sl-muted">What to fix, what to create and what to stop doing, prioritised by impact and effort and mapped to your team and agency.</p></div></li>
+        <li class="sl-step"><span class="sl-step__num">4</span><div><h3>Through the year</h3><p class="sl-muted">Your team runs the plan, or I oversee it with you. Progress is tracked on my platform and reported in a way you can take to the board.</p></div></li>
       </ol>
       <div class="sl-deliverables">
         <h3>What you get</h3>
@@ -165,7 +169,7 @@ faqs:
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#006d77" stroke-width="2.5" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>Clear recommendations for your content, PR, product and development teams</li>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#006d77" stroke-width="2.5" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>A way to report AI search impact upwards</li>
         </ul>
-        <p class="sl-deliverables__price">Every brand and market is different, so I quote once I understand yours.</p>
+        <p class="sl-deliverables__price">About two weeks, from AU$10,000 + GST. Retainers after the roadmap start from AU$8,000 a month + GST.</p>
       </div>
     </div>
   </div>

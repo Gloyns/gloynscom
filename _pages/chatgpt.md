@@ -16,7 +16,7 @@ image: '/images/andrew-gloyns.webp'
       <div class="col col-6 col-d-12">
         <div class="hero__left">
           <h1 class="hero__title">Is ChatGPT recommending your brand?</h1>
-          <p class="hero__description">I'm Andrew Gloyns, an independent AI search consultant. I help brands get found in Google and cited in ChatGPT and Google's AI Overviews and AI Mode. 15+ years, working directly with every client.</p>
+          <p class="hero__description">I'm Andrew Gloyns, an independent AI search consultant. I help brands get found in Google and cited in ChatGPT and Google's AI Overviews and AI Mode. 17 years, working directly with every client.</p>
         </div>
       </div>
 
@@ -148,7 +148,7 @@ image: '/images/andrew-gloyns.webp'
       </details>
       <details class="service-faq__item">
         <summary class="service-faq__question">How is an engagement structured?</summary>
-        <p class="service-faq__answer">Most clients start with an AI visibility audit, a fixed-scope piece covering where you appear, the narrative AI systems hold about you, and a prioritised roadmap. From there it's either a retainer (I run the programme) or your team executes with periodic check-ins.</p>
+        <p class="service-faq__answer">Most clients start with the AI Search Roadmap. It takes about two weeks and covers where you appear, the story AI tells about you, why competitors are recommended instead, and a plan for the year prioritised by impact and effort. From there your team runs the plan, or I oversee it with you on a retainer.</p>
       </details>
       <details class="service-faq__item">
         <summary class="service-faq__question">Do you work outside Australia?</summary>

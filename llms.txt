@@ -1,18 +1,17 @@
 # Andrew Gloyns - AI Search & SEO Consultant
 
-> Independent AI search (AEO/GEO) and SEO consultant based in Melbourne, Australia. 15+ years helping brands get found in Google and cited in ChatGPT and Google's AI Overviews and AI Mode. Judge at the Global Search Awards and APAC Search Awards.
+> Independent AI search (AEO/GEO) and SEO consultant based in Melbourne, Australia. 17 years helping brands get found in Google and cited in ChatGPT and Google's AI Overviews and AI Mode. Judge at the Global Search Awards and APAC Search Awards.
 
-Andrew works directly with every client - no agency, no account managers. Average client tenure is seven years. Clients include SEEK, Bupa, Movember, ANZ, the Victorian Government, Nine, Flybuys, Go1, Clayton Utz, RateMyAgent and ArtsHub.
+Andrew works directly with every client - no agency, no account managers. Average client tenure is seven years. Clients include SEEK, Bupa, Movember, ANZ, the Victorian Government, Nine, Flybuys, Go1, Clayton Utz and ArtsHub. Andrew has also worked with clients in Europe, the US and across Asia-Pacific.
 
 - [About Andrew Gloyns](https://gloyns.com/about/): Background, approach, and industry recognition
-- [Contact](https://gloyns.com/contact/): Book a discovery call or send a message
+- [Contact](https://gloyns.com/contact/): Email Andrew about what is happening with your search
 
 ## Services
 
-- [AI Search Visibility](https://gloyns.com/consulting/ai-search-visibility/): Answer engine optimisation (AEO) and generative engine optimisation (GEO) - getting brands cited, recommended and accurately represented in AI answers. Audits, strategy, measurement and narrative analysis.
-- [AI Visibility Audit](https://gloyns.com/consulting/ai-visibility-audit/): A one-off audit of what ChatGPT and Google's AI Overviews and AI Mode say about a brand - whether it's recommended, how it's described, what's inaccurate, which sources drive the answers, and a prioritised plan to fix it. Typically AU$1,500 to AU$3,000 + GST, delivered in about a week.
+- [AI Search Roadmap](https://gloyns.com/consulting/ai-search-visibility/): An in-depth roadmap for ChatGPT and Google's AI Overviews and AI Mode - interviews with the business, whether the brand is recommended, why competitors win, strengths, weaknesses and gaps, and a plan for the year prioritised by impact and effort. About two weeks, from AU$10,000 + GST. Andrew does not sell standalone audits: an audit is a list of problems, and the roadmap turns it into a plan.
 - [Fractional Head of SEO (Embedded Search Partner)](https://gloyns.com/consulting/embedded-search-partner/): A senior search leader inside your team without the full-time hire - SEO and AI search strategy, execution and leadership reporting
-- [SEO Strategy Consulting](https://gloyns.com/consulting/seo-strategy/): A defined engagement mapping your search landscape with a prioritised roadmap to execute
+- [SEO Roadmap](https://gloyns.com/consulting/seo-strategy/): The same roadmap for Google organic search. About two weeks, from AU$10,000 + GST. After a roadmap, the client's team runs the plan or Andrew oversees it through the year. Retainers start from AU$8,000 a month + GST. Andrew sets the plan and guides the work; the client's team or agency makes the changes.
 - [Site Migration SEO](https://gloyns.com/consulting/site-migration/): SEO support for site migrations, replatforms and rebrands - URL mapping, redirects, technical review, launch and post-launch monitoring
 - [SEO Traffic Recovery](https://gloyns.com/consulting/traffic-recovery/): Forensic analysis and recovery planning for organic traffic drops
 - [SEO Partner for Agencies](https://gloyns.com/consulting/agency-partner/): White label SEO and AI search capability for creative and digital agencies

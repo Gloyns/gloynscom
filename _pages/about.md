@@ -1,7 +1,7 @@
 ---
 layout: default
 title: About
-description: "About Andrew Gloyns - independent AI search and SEO consultant in Melbourne, Australia. 15+ years helping brands get found in Google and cited in AI search."
+description: "About Andrew Gloyns - independent AI search and SEO consultant in Melbourne, Australia. 17 years helping brands get found in Google and cited in AI search."
 permalink: /about/
 ---
 
@@ -77,8 +77,8 @@ permalink: /about/
 <div class="container animate">
   <div class="about-hero">
     <div class="about-hero__left">
-      <h1 class="about-hero__title">I've spent 15+ years making search work for brands that care about doing it right.</h1>
-      <p class="about-hero__description">I'm Andrew Gloyns - an independent AI search and SEO consultant with 15+ years of experience helping brands grow their visibility across Google and, more recently, AI search (ChatGPT, AI Mode et al).</p>
+      <h1 class="about-hero__title">I've spent 17 years making search work for brands that care about doing it right.</h1>
+      <p class="about-hero__description">I'm Andrew Gloyns - an independent AI search and SEO consultant with 17 years of experience helping brands grow their visibility across Google and, more recently, AI search (ChatGPT, AI Mode et al).</p>
       <!-- TODO-ANDREW: confirm Macedon Ranges vs Melbourne phrasing -->
       <p class="about-hero__description">Based in the Macedon Ranges, Victoria - working with clients across Melbourne, Australia and APAC. You can also find me on <a href="https://www.linkedin.com/in/andrewgloyns/" target="_blank" rel="noopener">LinkedIn</a>.</p>
       <p class="about-hero__note">I don't run an agency and I don't have a team. When you work with me, you work with me.</p>

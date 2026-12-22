@@ -113,9 +113,9 @@ faqs:
   <div class="container">
     <div class="service-proof__inner">
       <div class="service-proof__left">
-        <h2 class="service-proof__title">Legal background and 15+ years of senior search practice</h2>
+        <h2 class="service-proof__title">Legal background and 17 years of senior search practice</h2>
         <div class="service-proof__text">
-          <p>Before moving into search, I spent a number of years working at law firms in London and Hampshire, UK. I understand the environment, the expectations placed on expert witnesses, and the standard required. That background, combined with 15+ years at the senior level of the search industry, means I can operate effectively in legal proceedings without a steep learning curve on either side.</p>
+          <p>Before moving into search, I spent a number of years working at law firms in London and Hampshire, UK. I understand the environment, the expectations placed on expert witnesses, and the standard required. That background, combined with 17 years at the senior level of the search industry, means I can operate effectively in legal proceedings without a steep learning curve on either side.</p>
         </div>
       </div>
       <div class="service-proof__right">

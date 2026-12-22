@@ -39,16 +39,16 @@ image_caption: ''
     },
     {
       "@type": "Service",
-      "name": "SEO Strategy Consulting",
+      "name": "SEO Roadmap",
       "serviceType": "SEO Strategy Consulting",
-      "description": "A defined engagement mapping your landscape and handing you a prioritised roadmap across both traditional and AI search.",
+      "description": "An in-depth roadmap of your business, market and competitors in Google search, with a plan for the year prioritised by impact and effort. About two weeks, from AU$10,000 + GST.",
       "provider": { "@id": "https://gloyns.com/#org" }
     },
     {
       "@type": "Service",
       "name": "Site Migration SEO",
       "serviceType": "Site Migration SEO",
-      "description": "Hundreds of migrations over 15+ years. Minimise risk, maximise opportunity, and support through launch and beyond.",
+      "description": "Hundreds of migrations over 17 years. Minimise risk, maximise opportunity, and support through launch and beyond.",
       "provider": { "@id": "https://gloyns.com/#org" }
     },
     {
@@ -60,8 +60,9 @@ image_caption: ''
     },
     {
       "@type": "Service",
-      "name": "AI Search Visibility",
-      "description": "Helping your brand show up in ChatGPT, Google AI Mode, Google AI Overviews, and every AI surface.",
+      "name": "AI Search Roadmap",
+      "serviceType": "AI Search Consulting (AEO/GEO)",
+      "description": "Where your brand stands in ChatGPT and Google's AI Overviews and AI Mode, why competitors are recommended instead, and a plan for the year. About two weeks, from AU$10,000 + GST.",
       "provider": { "@id": "https://gloyns.com/#org" }
     }
   ]
@@ -70,5 +71,5 @@ image_caption: ''
 
 <div class="page-hero">
   <h1 class="page-hero__title">Services</h1>
-  <p class="page-hero__description">I've spent 15+ years working with brands who want lasting search visibility across all surfaces. Everything I do starts with understanding your users and ends with making it easy for Google and AI systems to surface you to them.</p>
+  <p class="page-hero__description">I've spent 17 years working with brands who want lasting search visibility across all surfaces. Everything I do starts with understanding your users and ends with making it easy for Google and AI systems to surface you to them.</p>
 </div>

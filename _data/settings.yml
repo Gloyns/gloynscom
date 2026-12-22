@@ -2,7 +2,7 @@
 # Site Settings
 title: Andrew Gloyns - AI Search & SEO Consultant
 logo: '/images/gloyns-logo.webp'
-description: "Andrew Gloyns is an independent AI search (AEO/GEO) and SEO consultant in Melbourne, Australia. 15+ years helping brands get found in Google and cited in ChatGPT and Google's AI Overviews and AI Mode."
+description: "Andrew Gloyns is an independent AI search (AEO/GEO) and SEO consultant in Melbourne, Australia. 17 years helping brands get found in Google and cited in ChatGPT and Google's AI Overviews and AI Mode."
 color_scheme: light # You can choose three modes auto, light, and dark. By default, the auto mode is set, which means the user can choose the light or dark mode themself.
 
 
@@ -100,14 +100,14 @@ valueprop__items:
 services:
   enable: true
   services__title: "How I can help"
-  services__footnote: "Also available: a one-off <a href='/consulting/ai-visibility-audit/'>AI visibility audit</a> · <a href='/consulting/adhoc/'>adhoc consulting</a> (hourly) · <a href='/consulting/expert-witness/'>SEO expert witness</a>"
+  services__footnote: "Also available: <a href='/consulting/adhoc/'>adhoc consulting</a> (hourly) and <a href='/consulting/expert-witness/'>SEO expert witness</a> work."
 
 service__items:
-  - badge: "Retainer"
-    badge_style: "retainer"
-    title: "AI Search Visibility"
+  - badge: "Roadmap"
+    badge_style: "project"
+    title: "AI Search Roadmap"
     url: "/consulting/ai-search-visibility/"
-    description: "Helping your brand show up in ChatGPT, Google AI Mode, Google AI Overviews, and every AI surface where your customers are asking questions."
+    description: "Where you stand in ChatGPT and Google's AI Overviews and AI Mode, why competitors are recommended instead, and a plan for the year. From $10,000 + GST."
 
   - badge: "Retainer"
     badge_style: "retainer"
@@ -115,17 +115,17 @@ service__items:
     url: "/consulting/embedded-search-partner/"
     description: "I sit inside your team, either onsite or remote, owning search strategy across SEO, AEO, content, and measurement - a fractional head of SEO inside your team."
 
-  - badge: "Project"
+  - badge: "Roadmap"
     badge_style: "project"
-    title: "SEO Strategy"
+    title: "SEO Roadmap"
     url: "/consulting/seo-strategy/"
-    description: "A defined engagement mapping your landscape and handing you a prioritised roadmap across both traditional and AI search."
+    description: "Your business, market and competitors in Google search, with a plan for the year prioritised by impact and effort. From $10,000 + GST."
 
   - badge: "Project"
     badge_style: "project"
     title: "Site Migration"
     url: "/consulting/site-migration/"
-    description: "Hundreds of migrations over 15+ years. Minimise risk, maximise opportunity, and support through launch and beyond."
+    description: "Hundreds of migrations over 17 years. Minimise risk, maximise opportunity, and support through launch and beyond."
 
   - badge: "Project"
     badge_style: "project"

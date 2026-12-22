@@ -108,7 +108,7 @@ service_description: "30 or 60-minute consultations for specific SEO and AI sear
       <div class="service-proof__left">
         <h2 class="service-proof__title">You talk directly to me, the whole way through</h2>
         <div class="service-proof__text">
-          <p>Adhoc sessions work because you get <strong>direct access to 15+ years of experience</strong>, with nobody in between. The questions in a one-hour session get the same level of care as the ones I tackle for my retained clients.</p>
+          <p>Adhoc sessions work because you get <strong>direct access to 17 years of experience</strong>, with nobody in between. The questions in a one-hour session get the same level of care as the ones I tackle for my retained clients.</p>
         </div>
       </div>
       <div class="service-proof__right">

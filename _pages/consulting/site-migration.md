@@ -43,7 +43,7 @@ faqs:
           <a href="/contact/" class="sl-btn sl-btn--primary">Talk to me about your migration</a>
           <a href="#how-it-works" class="sl-btn sl-btn--outline">How I work</a>
         </div>
-        <div class="sl-hero__bio sl-hero__bio--face"><img class="sl-hero__face" src="/images/andrew-gloyns-face.webp" alt="Andrew Gloyns" width="64" height="64"><p>I'm Andrew Gloyns, an independent SEO and AI search consultant with 15+ years' experience. I've supported hundreds of migrations since 2010, for brands including Bupa, Nine Digital and SEEK. The ones that go well have SEO in the room from the start.</p></div>
+        <div class="sl-hero__bio sl-hero__bio--face"><img class="sl-hero__face" src="/images/andrew-gloyns-face.webp" alt="Andrew Gloyns" width="64" height="64"><p>I'm Andrew Gloyns, an independent SEO and AI search consultant with 17 years' experience. I've supported hundreds of migrations since 2010, for brands including Bupa, Nine Digital and SEEK. The ones that go well have SEO in the room from the start.</p></div>
       </div>
       <div class="sl-hero__media sl-hero__media--visual">
         <div class="sl-hero__chart" aria-hidden="true">
@@ -193,7 +193,7 @@ faqs:
 <section class="sl-section sl-dark">
   <div class="container">
     <div class="sl-dark__head">
-      <h2 class="sl-title">Hundreds of migrations, and 15+ years of knowing where they go wrong.</h2>
+      <h2 class="sl-title">Hundreds of migrations, and 17 years of knowing where they go wrong.</h2>
       <p class="sl-dark__intro">I've seen every way a migration can fail. I know what to check and when, so there are fewer surprises after launch and faster fixes when they do happen.</p>
     </div>
     <div class="sl-stats">

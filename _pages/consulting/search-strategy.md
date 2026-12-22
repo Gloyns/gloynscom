@@ -1,20 +1,20 @@
 ---
 layout: default
-title: SEO Strategy
-seo_title: "SEO Strategy Consultant - Andrew Gloyns, Melbourne"
-description: "Senior SEO strategy for brands where organic search drives revenue: a prioritised roadmap across Google and AI search. 15+ years with SEEK, Bupa and more."
+title: SEO Roadmap
+seo_title: "SEO Strategy Consultant: SEO Roadmap - Andrew Gloyns, Melbourne"
+description: "Senior SEO strategy for brands where organic search drives revenue: an in-depth roadmap and a plan for the year. About two weeks, from $10,000 + GST."
 permalink: /consulting/seo-strategy/
-service_name: "SEO Strategy Consulting"
+service_name: "SEO Roadmap"
 service_type: "SEO Strategy Consulting"
-service_description: "A defined engagement that maps your search landscape across SEO and AI, then hands you a prioritised roadmap to execute."
+service_description: "An in-depth roadmap of your business, market and competitors in Google organic search, with a plan for the year prioritised by impact and effort. About two weeks, from AU$10,000 + GST."
 ---
 
 <div class="container animate">
-  <div class="service-breadcrumb"><a href="/consulting/">Services</a> / SEO Strategy</div>
+  <div class="service-breadcrumb"><a href="/consulting/">Services</a> / SEO Roadmap</div>
   <div class="service-hero">
     <div class="service-hero__left">
-      <h1 class="service-hero__title">SEO Strategy Consulting</h1>
-      <p class="service-hero__description">A defined engagement that maps your search landscape, identifies where the real opportunity is, and hands you a prioritised roadmap your team can actually execute. Clear priorities with clear rationale.</p>
+      <h1 class="service-hero__title">SEO Roadmap</h1>
+      <p class="service-hero__description">An in-depth look at your business, your market and your competitors in search. You get a plan of action for the year, prioritised by impact and effort, that your team can run. About two weeks, from AU$10,000 + GST.</p>
       <div class="service-hero__buttons">
         <a href="/contact/" class="service-hero__btn service-hero__btn--primary">Get in touch</a>
         <a href="/about/" class="service-hero__btn service-hero__btn--secondary">About Andrew</a>
@@ -25,9 +25,10 @@ service_description: "A defined engagement that maps your search landscape acros
       <div class="service-hero__sidebar">
         <span class="service-hero__sidebar-title">What you get</span>
         <ul class="service-hero__sidebar-list">
+          <li>Interviews with your team</li>
           <li>Search landscape analysis</li>
           <li>Competitor gap analysis</li>
-          <li>Prioritised SEO roadmap</li>
+          <li>A plan for the year, by impact and effort</li>
           <li>Quick wins and long-term plays</li>
           <li>Readout session with your team</li>
         </ul>
@@ -41,10 +42,10 @@ service_description: "A defined engagement that maps your search landscape acros
     <h2 class="service-content__title">Where should your search effort actually go?</h2>
     <div class="service-content__text">
       <p>A lot of SEO effort gets distributed across whatever feels most urgent without a coherent view of where the real opportunity lies. When providers focus on tactics, the work can start to rub against the brand and user-led principles that should be driving long-term performance.</p>
-      <p>A strategy engagement gives your team clarity: where you can realistically win, where competitors are beatable, and which areas deserve your attention first. If AI search is the main question, the <a href="/consulting/ai-visibility-audit/">AI visibility audit</a> is a smaller first step.</p>
+      <p>A strategy engagement gives your team clarity: where you can realistically win, where competitors are beatable, and which areas deserve your attention first. An audit only gives you a list of problems. The roadmap includes that audit, then turns it into a plan. If AI search is the main question, see the <a href="/consulting/ai-search-visibility/">AI Search Roadmap</a>.</p>
     </div>
     <blockquote class="service-quote">
-      <p>Strategy engagements often lead to ongoing retainers but that's entirely optional. The deliverable stands on its own and your team can run with it independently.</p>
+      <p>Your team can run the roadmap on its own, or I can oversee it with you through the year. Retainers start from AU$8,000 a month + GST, depending on scope.</p>
     </blockquote>
   </div>
 </div>
@@ -105,7 +106,7 @@ service_description: "A defined engagement that maps your search landscape acros
   <div class="container">
     <div class="service-proof__inner">
       <div class="service-proof__left">
-        <h2 class="service-proof__title">15+ years of knowing where the opportunity actually is.</h2>
+        <h2 class="service-proof__title">17 years of knowing where the opportunity actually is.</h2>
         <div class="service-proof__text">
           <p>I've done this across recruitment, real estate, arts media, hospitality, and more. <strong>The landscape analysis doesn't change.</strong> The analytical approach doesn't. I know how to separate genuine opportunity from noise.</p>
         </div>
